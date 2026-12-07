@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EZX4NHP5R1');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer — Focus Timer with Breaks, Free Online</title>
+  <meta name="description" content="Free Pomodoro timer: 25-minute focus sessions with short and long breaks, cycle counter and sound alert. No signup, works in your browser.">
+  <meta name="keywords" content="pomodoro timer, focus timer, study timer, productivity timer, pomodoro technique">
+  <meta property="og:title" content="Pomodoro Timer — Focus Timer with Breaks, Free Online">
+  <meta property="og:description" content="Free Pomodoro timer: 25-minute focus sessions with short and long breaks, cycle counter and sound alert. No signup, works in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/pomodoro-timer/">
+  <meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Pomodoro Timer — Focus Timer with Breaks, Free Online">
+  <meta name="twitter:description" content="Free Pomodoro timer: 25-minute focus sessions with short and long breaks, cycle counter and sound alert. No signup, works in your browser.">
+  <link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+  <link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/pomodoro-timer/">
+  <link rel="stylesheet" href="/zaptools/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},
+    {"@type":"ListItem","position":2,"name":"Pomodoro Timer","item":"https://muhammadyousafb396-byte.github.io/zaptools/pomodoro-timer/"}]}
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does the timer keep running if I switch tabs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The timer is based on the clock, so it stays accurate even if the tab is in the background, though the sound alert plays when the tab can run audio."}}, {"@type": "Question", "name": "Can I change the session length?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Set any focus, break and long-break lengths before starting; the classic setup is 25 / 5 / 15 minutes."}}, {"@type": "Question", "name": "Is anything uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. The timer runs entirely in your browser."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Pomodoro Timer","url":"https://muhammadyousafb396-byte.github.io/zaptools/pomodoro-timer/","description":"Free Pomodoro timer: 25-minute focus sessions with short and long breaks, cycle counter and sound alert. No signup, works in your browser.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+  <a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+  <section class="tool-hero"><div class="container">
+    <h1>Pomodoro Timer</h1>
+    <p>Work in focused 25-minute sprints with timed breaks — the Pomodoro Technique for study and deep work.</p>
+  </div></section>
+  <div class="container">
+    <p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Pomodoro Timer</p>
+    <section class="tool-box" aria-label="Pomodoro Timer tool">
+      <div class="form-row">
+        <div class="field"><label for="pomFocus">Focus (minutes)</label><input type="number" id="pomFocus" value="25" min="1" max="180"></div>
+        <div class="field"><label for="pomBreak">Break (minutes)</label><input type="number" id="pomBreak" value="5" min="1" max="60"></div>
+        <div class="field"><label for="pomLong">Long break (minutes)</label><input type="number" id="pomLong" value="15" min="1" max="90"></div>
+      </div>
+      <div class="result-box" style="text-align:center">
+        <div id="pomPhase" style="font-weight:700">Ready to focus</div>
+        <div id="pomClock" style="font-size:3.2rem;font-weight:800;line-height:1.15">25:00</div>
+        <div id="pomCycles" style="color:var(--muted)">Completed focus sessions: 0</div>
+      </div>
+      <div class="form-row" style="justify-content:center">
+        <button class="btn btn-grad" id="pomStart">▶ Start Focus</button>
+        <button class="btn btn-ghost" id="pomPause">Pause</button>
+        <button class="btn btn-ghost" id="pomReset">Reset</button>
+      </div>
+    </section>
+    <section class="prose">
+      <h2>What is the Pomodoro Technique?</h2>
+      <p>The Pomodoro Technique splits work into focused intervals — traditionally <strong>25 minutes of work followed by a 5-minute break</strong>. After four focus sessions, take a longer 15–30 minute break. Short, timed sprints make starting easier and regular breaks keep your attention fresh.</p>
+      <h3>Tips</h3>
+      <ul><li>Pick one task before starting and silence notifications.</li><li>During breaks, stand up, stretch and look away from the screen.</li><li>If 25 minutes feels short, try 50-minute focus with a 10-minute break.</li></ul>
+    </section>
+    <section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose">
+      <details><summary>Does the timer keep running if I switch tabs?</summary><p>Yes. The timer is based on the clock, so it stays accurate even if the tab is in the background, though the sound alert plays when the tab can run audio.</p></details><details><summary>Can I change the session length?</summary><p>Yes. Set any focus, break and long-break lengths before starting; the classic setup is 25 / 5 / 15 minutes.</p></details><details><summary>Is anything uploaded?</summary><p>No. The timer runs entirely in your browser.</p></details>
+    </div></section>
+  </div>
+</main>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+    <div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+    <div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+    <div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+  </div>
+  <nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub — 75 AI tools with pricing and money-making ideas</a> · <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub — 613 copy-paste AI prompts</a> · <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 63 free online tools, no signup</a> · <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub — practical sustainable living ideas</a></nav>
+  <div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+<script>
+(function(){
+  var timer=null,remaining=25*60,phase='focus',cycles=0,running=false,endAt=0;
+  var clock=document.getElementById('pomClock'),phaseEl=document.getElementById('pomPhase'),cycEl=document.getElementById('pomCycles');
+  function fmt(s){s=Math.max(0,Math.round(s));var m=Math.floor(s/60),x=s%60;return (m<10?'0':'')+m+':'+(x<10?'0':'')+x;}
+  function draw(){clock.textContent=fmt(remaining);cycEl.textContent='Completed focus sessions: '+cycles;}
+  function beep(){try{var C=window.AudioContext||window.webkitAudioContext;var ctx=new C();var o=ctx.createOscillator(),g=ctx.createGain();o.connect(g);g.connect(ctx.destination);o.frequency.value=880;g.gain.value=0.15;o.start();setTimeout(function(){o.stop();ctx.close();},700);}catch(e){}}
+  function mins(id,d){var v=+document.getElementById(id).value;return (v>0?v:d)*60;}
+  function setPhase(p){phase=p;remaining=p==='focus'?mins('pomFocus',25):(p==='long'?mins('pomLong',15):mins('pomBreak',5));phaseEl.textContent=p==='focus'?'Focus time':(p==='long'?'Long break — relax':'Break time');draw();}
+  function tick(){remaining=(endAt-Date.now())/1000;if(remaining<=0){beep();if(phase==='focus'){cycles++;setPhase(cycles%4===0?'long':'break');}else{setPhase('focus');}endAt=Date.now()+remaining*1000;}draw();}
+  function start(){if(running)return;running=true;if(phaseEl.textContent==='Ready to focus')setPhase('focus');endAt=Date.now()+remaining*1000;timer=setInterval(tick,250);document.getElementById('pomStart').textContent='▶ Running…';}
+  document.getElementById('pomStart').addEventListener('click',start);
+  document.getElementById('pomPause').addEventListener('click',function(){if(!running)return;running=false;clearInterval(timer);remaining=Math.max(0,(endAt-Date.now())/1000);draw();document.getElementById('pomStart').textContent='▶ Resume';});
+  document.getElementById('pomReset').addEventListener('click',function(){running=false;clearInterval(timer);cycles=0;phase='focus';remaining=mins('pomFocus',25);phaseEl.textContent='Ready to focus';document.getElementById('pomStart').textContent='▶ Start Focus';draw();});
+  draw();
+})();
+</script>
+<!-- Cookie consent banner -->
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:14px 20px;z-index:9999;font-size:14px;box-shadow:0 -2px 10px rgba(0,0,0,.3);font-family:inherit;">
+  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+    <span>We use cookies for analytics. <a href="/zaptools/privacy.html" style="color:#7aa2ff;">Learn more</a></span>
+    <button onclick="acceptCookies()" style="background:#4f7cff;color:#fff;border:none;padding:8px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:14px;">Accept</button>
+  </div>
+</div>
+<script>
+(function(){
+  try{
+    if(!localStorage.getItem('cookie-consent')){document.getElementById('cookie-banner').style.display='block';}
+    window.acceptCookies=function(){try{localStorage.setItem('cookie-consent','accepted');}catch(e){}document.getElementById('cookie-banner').style.display='none';};
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
