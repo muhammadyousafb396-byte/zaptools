@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EZX4NHP5R1');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sleep Calculator — Best Bedtime &amp; Wake-Up Times Free</title>
+  <meta name="description" content="Free sleep calculator: find the best bedtime for your wake-up time, or the best wake-up time from when you go to bed, based on 90-minute sleep cycles.">
+  <meta name="keywords" content="sleep calculator, bedtime calculator, wake up calculator, sleep cycles, what time should i go to bed">
+  <meta property="og:title" content="Sleep Calculator — Best Bedtime &amp; Wake-Up Times Free">
+  <meta property="og:description" content="Free sleep calculator based on 90-minute sleep cycles. Find your ideal bedtime or wake-up time instantly.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/sleep-calculator/">
+  <meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Sleep Calculator — Best Bedtime &amp; Wake-Up Times Free">
+  <meta name="twitter:description" content="Free sleep calculator based on 90-minute sleep cycles. Find your ideal bedtime or wake-up time instantly.">
+  <link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+  <link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/sleep-calculator/">
+  <link rel="stylesheet" href="/zaptools/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},
+    {"@type":"ListItem","position":2,"name":"Sleep Calculator","item":"https://muhammadyousafb396-byte.github.io/zaptools/sleep-calculator/"}]}
+  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long is one sleep cycle?","acceptedAnswer":{"@type":"Answer","text":"A full sleep cycle lasts about 90 minutes. Waking at the end of a cycle, rather than in the middle of deep sleep, usually feels easier and more refreshing."}},{"@type":"Question","name":"How many hours of sleep do adults need?","acceptedAnswer":{"@type":"Answer","text":"Most adults need 7 to 9 hours of sleep, which is roughly 5 to 6 full 90-minute cycles."}},{"@type":"Question","name":"Why does the calculator add time to fall asleep?","acceptedAnswer":{"@type":"Answer","text":"Most people take around 14 minutes to fall asleep after getting into bed, so the calculator counts that time before your first sleep cycle begins. You can adjust it."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Sleep Calculator","url":"https://muhammadyousafb396-byte.github.io/zaptools/sleep-calculator/","description":"Free sleep calculator: find the best bedtime for your wake-up time, or the best wake-up time from when you go to bed, based on 90-minute sleep cycles.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+  <a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+  <section class="tool-hero"><div class="container">
+    <h1>Sleep Calculator</h1>
+    <p>Wake up refreshed by timing your sleep in full 90-minute cycles. Pick a wake-up time to get ideal bedtimes, or a bedtime to get ideal wake-up times.</p>
+  </div></section>
+  <div class="container">
+    <p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Sleep Calculator</p>
+    <section class="tool-box" aria-label="Sleep Calculator tool">
+      <div class="form-row">
+        <div class="field"><label for="sleepMode">I want to calculate</label>
+          <select id="sleepMode">
+            <option value="bedtime">Bedtime — I must wake up at…</option>
+            <option value="wakeup">Wake-up time — I go to bed at…</option>
+          </select></div>
+        <div class="field"><label for="sleepTime" id="sleepTimeLabel">Wake-up time</label><input type="time" id="sleepTime" value="07:00" style="padding:11px 13px;border:1.5px solid var(--border);border-radius:9px;font-size:1rem;font-family:inherit;width:100%;background:#fff"></div>
+        <div class="field"><label for="fallAsleep">Minutes to fall asleep</label><input type="number" id="fallAsleep" value="14" min="0" max="120"></div>
+      </div>
+      <div class="form-row">
+        <button class="btn btn-grad" id="sleepBtn">🌙 Calculate</button>
+        <button class="btn btn-ghost" id="sleepNowBtn">Use Current Time</button>
+      </div>
+      <div class="result-box" id="sleepResult" role="status">Choose a time and press Calculate.</div>
+      <p class="status">Tip: 5–6 cycles (7.5–9 hours of sleep) suits most adults. Times are a guide, not medical advice.</p>
+    </section>
+    <section class="prose">
+      <h2>How the sleep calculator works</h2>
+      <p>During the night you move through repeating <strong>sleep cycles of about 90 minutes</strong>, from light sleep into deep sleep and REM (dream) sleep. If your alarm goes off in the middle of deep sleep, you can feel groggy even after a long night. Waking at the <em>end</em> of a cycle tends to feel much easier.</p>
+      <p>This calculator works backwards (or forwards) from your chosen time in 90-minute blocks, and adds the time you usually need to fall asleep — about 14 minutes for most people. For example, to wake at 7:00 AM after 6 cycles, you should be in bed by about 9:46 PM.</p>
+      <h3>How much sleep do you need?</h3>
+      <ul>
+        <li><strong>Adults:</strong> 7–9 hours (5–6 cycles)</li>
+        <li><strong>Teenagers:</strong> 8–10 hours (about 6 cycles)</li>
+        <li><strong>School-age children:</strong> 9–12 hours (6–8 cycles)</li>
+      </ul>
+      <p>Consistency matters too: going to bed and waking at similar times every day helps your body clock more than any single perfect night.</p>
+    </section>
+    <section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose">
+      <details><summary>How long is one sleep cycle?</summary><p>A full sleep cycle lasts about 90 minutes. Waking at the end of a cycle, rather than in the middle of deep sleep, usually feels easier and more refreshing.</p></details>
+      <details><summary>How many hours of sleep do adults need?</summary><p>Most adults need 7 to 9 hours of sleep, which is roughly 5 to 6 full 90-minute cycles.</p></details>
+      <details><summary>Why does the calculator add time to fall asleep?</summary><p>Most people take around 14 minutes to fall asleep after getting into bed, so the calculator counts that time before your first sleep cycle begins. You can adjust it.</p></details>
+    </div></section>
+  </div>
+</main>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+    <div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+    <div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+    <div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+  </div>
+  <nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub — 75 AI tools with pricing and money-making ideas</a> · <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub — 613 copy-paste AI prompts</a> · <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 65 free online tools, no signup</a> · <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub — practical sustainable living ideas</a></nav>
+  <div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+<script>
+(function(){
+  var modeEl=document.getElementById('sleepMode'),timeEl=document.getElementById('sleepTime'),
+      labelEl=document.getElementById('sleepTimeLabel'),fallEl=document.getElementById('fallAsleep'),
+      out=document.getElementById('sleepResult');
+  function fmt(mins){
+    mins=((mins%1440)+1440)%1440;
+    var h=Math.floor(mins/60),m=mins%60,ap=h<12?'AM':'PM',h12=h%12||12;
+    return h12+':'+(m<10?'0':'')+m+' '+ap;
+  }
+  function syncLabel(){
+    labelEl.textContent=modeEl.value==='bedtime'?'Wake-up time':'Bedtime';
+  }
+  function calc(){
+    var parts=(timeEl.value||'').split(':');
+    if(parts.length!==2){out.textContent='Please choose a valid time.';return;}
+    var base=(+parts[0])*60+(+parts[1]);
+    var fall=Math.min(120,Math.max(0,+fallEl.value||0));
+    var rows=[];
+    for(var cycles=6;cycles>=3;cycles--){
+      var sleepMins=cycles*90;
+      var t=modeEl.value==='bedtime'?base-sleepMins-fall:base+fall+sleepMins;
+      var hrs=(sleepMins/60).toFixed(1).replace(/\.0$/,'');
+      var tag=cycles>=5?' <strong style="color:var(--indigo-dark)">★ recommended</strong>':'';
+      rows.push('<div style="padding:8px 0;border-bottom:1px solid var(--border)"><strong style="font-size:1.2rem">'+fmt(t)+'</strong> — '+cycles+' cycles · '+hrs+' hours of sleep'+tag+'</div>');
+    }
+    var heading=modeEl.value==='bedtime'
+      ?'To wake up at <strong>'+fmt(base)+'</strong>, go to bed at one of these times:'
+      :'If you go to bed at <strong>'+fmt(base)+'</strong>, wake up at one of these times:';
+    out.innerHTML=heading+'<div style="margin-top:10px">'+rows.join('')+'</div><small style="color:var(--muted)">Includes '+fall+' minutes to fall asleep.</small>';
+  }
+  modeEl.addEventListener('change',function(){syncLabel();calc();});
+  timeEl.addEventListener('change',calc);
+  fallEl.addEventListener('input',calc);
+  document.getElementById('sleepBtn').addEventListener('click',calc);
+  document.getElementById('sleepNowBtn').addEventListener('click',function(){
+    var d=new Date();
+    timeEl.value=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+    if(modeEl.value!=='wakeup'){modeEl.value='wakeup';syncLabel();}
+    calc();
+  });
+  syncLabel();calc();
+})();
+</script>
+<!-- Cookie consent banner -->
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:14px 20px;z-index:9999;font-size:14px;box-shadow:0 -2px 10px rgba(0,0,0,.3);font-family:inherit;">
+  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+    <span>We use cookies for analytics. <a href="/zaptools/privacy.html" style="color:#7aa2ff;">Learn more</a></span>
+    <button onclick="acceptCookies()" style="background:#4f7cff;color:#fff;border:none;padding:8px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:14px;">Accept</button>
+  </div>
+</div>
+<script>
+(function(){
+  try{
+    if(!localStorage.getItem('cookie-consent')){document.getElementById('cookie-banner').style.display='block';}
+    window.acceptCookies=function(){try{localStorage.setItem('cookie-consent','accepted');}catch(e){}document.getElementById('cookie-banner').style.display='none';};
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EZX4NHP5R1');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regex Tester — Test Regular Expressions Online Free</title>
+  <meta name="description" content="Free online regex tester: test regular expressions live with match highlighting, capture groups and find-and-replace preview. Runs privately in your browser.">
+  <meta name="keywords" content="regex tester, regular expression tester, regex online, test regex, regex checker, javascript regex">
+  <meta property="og:title" content="Regex Tester — Test Regular Expressions Online Free">
+  <meta property="og:description" content="Test regular expressions live with match highlighting, capture groups and replace preview. Free, no signup.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/regex-tester/">
+  <meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Regex Tester — Test Regular Expressions Online Free">
+  <meta name="twitter:description" content="Test regular expressions live with match highlighting, capture groups and replace preview. Free, no signup.">
+  <link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+  <link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/regex-tester/">
+  <link rel="stylesheet" href="/zaptools/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},
+    {"@type":"ListItem","position":2,"name":"Regex Tester","item":"https://muhammadyousafb396-byte.github.io/zaptools/regex-tester/"}]}
+  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which regex flavour does this tester use?","acceptedAnswer":{"@type":"Answer","text":"It uses JavaScript regular expressions, which cover the common syntax shared by most languages: character classes, quantifiers, groups, anchors and lookaheads."}},{"@type":"Question","name":"What do the flags g, i, m and s mean?","acceptedAnswer":{"@type":"Answer","text":"g finds all matches instead of stopping at the first, i ignores letter case, m makes ^ and $ match at line starts and ends, and s lets the dot match newline characters too."}},{"@type":"Question","name":"Is my test text sent to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Matching runs entirely in your browser, so your pattern and text stay on your device."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Regex Tester","url":"https://muhammadyousafb396-byte.github.io/zaptools/regex-tester/","description":"Free online regex tester: test regular expressions live with match highlighting, capture groups and find-and-replace preview.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+  <a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+  <section class="tool-hero"><div class="container">
+    <h1>Regex Tester</h1>
+    <p>Test regular expressions live — matches are highlighted as you type, with capture groups and a find-and-replace preview.</p>
+  </div></section>
+  <div class="container">
+    <p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Regex Tester</p>
+    <section class="tool-box" aria-label="Regex Tester tool">
+      <div class="form-row">
+        <div class="field" style="flex:3"><label for="rxPattern">Regular expression</label><input type="text" id="rxPattern" value="[\w.+-]+@[\w-]+\.[\w.]+" spellcheck="false" style="font-family:monospace"></div>
+        <div class="field" style="flex:1"><label>Flags</label>
+          <div style="display:flex;gap:12px;padding:11px 0;flex-wrap:wrap">
+            <label style="font-weight:600"><input type="checkbox" id="flagG" checked> g</label>
+            <label style="font-weight:600"><input type="checkbox" id="flagI" checked> i</label>
+            <label style="font-weight:600"><input type="checkbox" id="flagM"> m</label>
+            <label style="font-weight:600"><input type="checkbox" id="flagS"> s</label>
+          </div></div>
+      </div>
+      <div class="field"><label for="rxText">Test text</label><textarea id="rxText" rows="6" spellcheck="false" style="font-family:monospace">Contact us at hello@example.com or support@zaptools.io for help.
+Invalid addresses like not-an-email or missing@dot will not match.</textarea></div>
+      <p class="status" id="rxStatus" role="status"></p>
+      <div class="field" style="margin-top:14px"><label>Highlighted matches</label>
+        <div id="rxHighlight" style="white-space:pre-wrap;word-break:break-word;font-family:monospace;background:#f8f9ff;border:1.5px solid var(--border);border-radius:9px;padding:13px;min-height:60px"></div></div>
+      <div id="rxMatches" style="margin-top:14px"></div>
+      <div class="form-row" style="margin-top:18px">
+        <div class="field"><label for="rxReplace">Replace matches with (use $1, $2 for groups)</label><input type="text" id="rxReplace" value="[email hidden]" spellcheck="false" style="font-family:monospace"></div>
+        <button class="btn btn-ghost" id="rxCopyReplace">Copy Result</button>
+      </div>
+      <div class="field"><label for="rxReplaceOut">Replace preview</label><textarea id="rxReplaceOut" rows="4" readonly style="font-family:monospace"></textarea></div>
+      <div class="form-row" style="margin-top:14px">
+        <button class="btn btn-ghost" data-example="email">Example: Email</button>
+        <button class="btn btn-ghost" data-example="date">Example: Date</button>
+        <button class="btn btn-ghost" data-example="phone">Example: Phone</button>
+        <button class="btn btn-ghost" data-example="url">Example: URL</button>
+      </div>
+    </section>
+    <section class="prose">
+      <h2>How to use the regex tester</h2>
+      <p>Type a <strong>regular expression</strong> and your test text — matches highlight instantly, so you can see exactly what your pattern catches and what it misses. The match list shows each match with its position and any <strong>capture groups</strong> (the parts in parentheses), and the replace preview shows the result of a find-and-replace using <code>$1</code>, <code>$2</code> and so on for those groups.</p>
+      <h3>Quick regex cheat sheet</h3>
+      <ul>
+        <li><code>\d</code> digit · <code>\w</code> letter, digit or underscore · <code>\s</code> whitespace · <code>.</code> any character</li>
+        <li><code>+</code> one or more · <code>*</code> zero or more · <code>?</code> optional · <code>{2,4}</code> between 2 and 4 times</li>
+        <li><code>^</code> start · <code>$</code> end · <code>[abc]</code> one of a, b, c · <code>[^abc]</code> anything except a, b, c</li>
+        <li><code>(…)</code> capture group · <code>(?:…)</code> non-capturing group · <code>a|b</code> a or b</li>
+        <li>Flags: <code>g</code> all matches · <code>i</code> ignore case · <code>m</code> multiline anchors · <code>s</code> dot matches newlines</li>
+      </ul>
+      <p>This tester uses <strong>JavaScript regex syntax</strong>, which shares the core features of most languages. Everything runs in your browser — your text is never uploaded.</p>
+    </section>
+    <section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose">
+      <details><summary>Which regex flavour does this tester use?</summary><p>It uses JavaScript regular expressions, which cover the common syntax shared by most languages: character classes, quantifiers, groups, anchors and lookaheads.</p></details>
+      <details><summary>What do the flags g, i, m and s mean?</summary><p><code>g</code> finds all matches instead of stopping at the first, <code>i</code> ignores letter case, <code>m</code> makes <code>^</code> and <code>$</code> match at line starts and ends, and <code>s</code> lets the dot match newline characters too.</p></details>
+      <details><summary>Is my test text sent to a server?</summary><p>No. Matching runs entirely in your browser, so your pattern and text stay on your device.</p></details>
+    </div></section>
+  </div>
+</main>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+    <div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+    <div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+    <div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+  </div>
+  <nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub — 75 AI tools with pricing and money-making ideas</a> · <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub — 613 copy-paste AI prompts</a> · <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 65 free online tools, no signup</a> · <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub — practical sustainable living ideas</a></nav>
+  <div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+<script>
+(function(){
+  var patEl=document.getElementById('rxPattern'),textEl=document.getElementById('rxText'),
+      statusEl=document.getElementById('rxStatus'),hlEl=document.getElementById('rxHighlight'),
+      listEl=document.getElementById('rxMatches'),repEl=document.getElementById('rxReplace'),
+      repOut=document.getElementById('rxReplaceOut');
+  var flagEls={g:'flagG',i:'flagI',m:'flagM',s:'flagS'};
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function flags(){
+    var f='';for(var k in flagEls){if(document.getElementById(flagEls[k]).checked)f+=k;}return f;
+  }
+  function run(){
+    var pattern=patEl.value,text=textEl.value;
+    if(!pattern){statusEl.textContent='Enter a regular expression to start.';hlEl.textContent=text;listEl.innerHTML='';repOut.value='';return;}
+    var re;
+    try{re=new RegExp(pattern,flags());}
+    catch(e){statusEl.textContent='✕ Invalid regex: '+e.message;hlEl.textContent=text;listEl.innerHTML='';repOut.value='';return;}
+    var matches=[],m,guard=0;
+    if(re.global){
+      while((m=re.exec(text))!==null&&guard++<500){
+        matches.push(m);
+        if(m[0]==='')re.lastIndex++;
+      }
+    }else{
+      m=re.exec(text);if(m)matches.push(m);
+    }
+    statusEl.textContent=matches.length
+      ?'✓ '+matches.length+' match'+(matches.length===1?'':'es')+' found.'
+      :'No matches found.';
+    var html='',last=0;
+    matches.forEach(function(mm){
+      html+=esc(text.slice(last,mm.index))+'<mark style="background:#ffe58a;border-radius:3px;padding:0 1px">'+esc(mm[0])+'</mark>';
+      last=mm.index+mm[0].length;
+    });
+    html+=esc(text.slice(last));
+    hlEl.innerHTML=html||'<span style="color:var(--muted)">(empty text)</span>';
+    if(matches.length){
+      var rows=matches.slice(0,50).map(function(mm,i){
+        var groups=mm.slice(1).map(function(g,j){
+          return '<div style="font-size:.88rem;color:var(--muted)">Group '+(j+1)+': <code>'+esc(g===undefined?'(no match)':g)+'</code></div>';
+        }).join('');
+        return '<div style="padding:8px 0;border-bottom:1px solid var(--border)"><strong>Match '+(i+1)+'</strong> at index '+mm.index+': <code>'+esc(mm[0])+'</code>'+groups+'</div>';
+      }).join('');
+      listEl.innerHTML=rows+(matches.length>50?'<p class="status">Showing first 50 of '+matches.length+' matches.</p>':'');
+    }else{listEl.innerHTML='';}
+    try{repOut.value=text.replace(new RegExp(pattern,flags()),repEl.value);}
+    catch(e){repOut.value='';}
+  }
+  [patEl,textEl,repEl].forEach(function(el){el.addEventListener('input',run);});
+  for(var k in flagEls){document.getElementById(flagEls[k]).addEventListener('change',run);}
+  document.getElementById('rxCopyReplace').addEventListener('click',function(){copyText('rxReplaceOut',this);});
+  var examples={
+    email:{p:'[\\w.+-]+@[\\w-]+\\.[\\w.]+',t:'Contact us at hello@example.com or support@zaptools.io for help.\nInvalid addresses like not-an-email or missing@dot will not match.'},
+    date:{p:'\\b(\\d{4})-(\\d{2})-(\\d{2})\\b',t:'Release dates: 2026-01-15, 2026-12-09 and a bad one 09-12-2026.'},
+    phone:{p:'\\+?\\d[\\d\\s-]{7,}\\d',t:'Call +1 555-123-4567 or 0300 1234567 for details.'},
+    url:{p:'https?://[^\\s]+',t:'Visit https://example.com/tools or http://zaptools.io today.'}
+  };
+  document.querySelectorAll('[data-example]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var ex=examples[btn.getAttribute('data-example')];
+      if(ex){patEl.value=ex.p;textEl.value=ex.t;run();}
+    });
+  });
+  run();
+})();
+</script>
+<!-- Cookie consent banner -->
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:14px 20px;z-index:9999;font-size:14px;box-shadow:0 -2px 10px rgba(0,0,0,.3);font-family:inherit;">
+  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+    <span>We use cookies for analytics. <a href="/zaptools/privacy.html" style="color:#7aa2ff;">Learn more</a></span>
+    <button onclick="acceptCookies()" style="background:#4f7cff;color:#fff;border:none;padding:8px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:14px;">Accept</button>
+  </div>
+</div>
+<script>
+(function(){
+  try{
+    if(!localStorage.getItem('cookie-consent')){document.getElementById('cookie-banner').style.display='block';}
+    window.acceptCookies=function(){try{localStorage.setItem('cookie-consent','accepted');}catch(e){}document.getElementById('cookie-banner').style.display='none';};
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
