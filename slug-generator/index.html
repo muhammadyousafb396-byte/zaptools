@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EZX4NHP5R1');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slug Generator — Free URL Slug Maker Online</title>
+  <meta name="description" content="Create clean, SEO-friendly URL slugs from any title instantly. Lowercase, hyphens or underscores, remove stop words — free, no signup.">
+  <meta name="keywords" content="slug generator, url slug maker, seo slug, permalink generator, slugify online">
+  <meta property="og:title" content="Slug Generator — Free URL Slug Maker Online">
+  <meta property="og:description" content="Create clean, SEO-friendly URL slugs from any title instantly. Lowercase, hyphens or underscores, remove stop words — free, no signup.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/slug-generator/">
+  <meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Slug Generator — Free URL Slug Maker Online">
+  <meta name="twitter:description" content="Create clean, SEO-friendly URL slugs from any title instantly. Lowercase, hyphens or underscores, remove stop words — free, no signup.">
+  <link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+  <link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/slug-generator/">
+  <link rel="stylesheet" href="/zaptools/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},
+    {"@type":"ListItem","position":2,"name":"Slug Generator","item":"https://muhammadyousafb396-byte.github.io/zaptools/slug-generator/"}]}
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I use hyphens or underscores in a slug?", "acceptedAnswer": {"@type": "Answer", "text": "Hyphens. Google treats hyphens as word separators, while underscores join words together, so hyphenated slugs are clearer for search engines and readers."}}, {"@type": "Question", "name": "Does this tool handle accented letters?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Accented characters such as \u00e9, \u00fc and \u00f1 are converted to their plain equivalents (e, u, n) so the slug stays URL-safe."}}, {"@type": "Question", "name": "Can I generate slugs in bulk?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 paste one title per line and you will get one slug per line, ready to copy into a spreadsheet or CMS."}}, {"@type": "Question", "name": "Is my text uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Slug generation happens entirely in your browser with JavaScript. Nothing you type leaves your device."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Slug Generator","url":"https://muhammadyousafb396-byte.github.io/zaptools/slug-generator/","description":"Create clean, SEO-friendly URL slugs from any title instantly. Lowercase, hyphens or underscores, remove stop words — free, no signup.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+  <a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+  <section class="tool-hero"><div class="container">
+    <h1>Slug Generator</h1>
+    <p>Turn any title into a clean, SEO-friendly URL slug in one click.</p>
+  </div></section>
+  <div class="container">
+    <p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Slug Generator</p>
+    <section class="tool-box" aria-label="Slug Generator tool">
+
+      <div class="field"><label for="sgIn">Title or text (one per line for bulk slugs)</label>
+      <textarea id="sgIn" placeholder="e.g. 10 Best Free Online Tools in 2026!">10 Best Free Online Tools in 2026!</textarea></div>
+      <div class="form-row" style="margin-top:14px">
+        <div class="field"><label for="sgSep">Separator</label><select id="sgSep"><option value="-">Hyphen ( - ) — recommended for SEO</option><option value="_">Underscore ( _ )</option></select></div>
+        <div class="field"><label for="sgStop">Remove stop words</label><select id="sgStop"><option value="0">No — keep all words</option><option value="1">Yes — remove the, a, and, of…</option></select></div>
+        <div class="field"><label for="sgMax">Max length (0 = no limit)</label><input type="number" id="sgMax" value="0" min="0" step="1"></div>
+      </div>
+      <div class="result-box" id="sgOut" role="status" style="word-break:break-all;font-family:monospace">10-best-free-online-tools-in-2026</div>
+      <div class="form-row" style="margin-top:14px"><button class="btn btn-grad" id="sgCopy">Copy Slug</button><button class="btn btn-ghost" id="sgClear">Clear</button></div>
+      <p class="status" id="sgStatus"></p>
+
+    </section>
+    <section class="prose">
+
+      <h2>What is a URL slug?</h2>
+      <p>A slug is the readable part of a web address after the domain — for example, <strong>best-free-online-tools</strong> in <em>example.com/best-free-online-tools/</em>. Short, keyword-rich slugs help search engines and readers understand a page before they click, and they are far easier to share than URLs full of numbers and symbols.</p>
+      <h3>How to write a good slug</h3>
+      <ul><li>Keep it short — three to five meaningful words is ideal.</li><li>Use hyphens between words; search engines treat them as spaces.</li><li>Use lowercase letters only, with no punctuation or special characters.</li><li>Include your main keyword, but never stuff extra words in.</li><li>Remove filler words like "the" and "a" if the slug gets long.</li></ul>
+      <p>This tool handles accents (é becomes e), strips punctuation, collapses repeated separators and can slugify a whole list of titles at once — one per line. Pair it with our <a href="/zaptools/seo-checker/">SEO Checker</a> and <a href="/zaptools/text-case-converter/">Text Case Converter</a> for a complete publishing workflow. Everything runs in your browser; your titles are never uploaded.</p>
+
+    </section>
+    <section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose">
+<details><summary>Should I use hyphens or underscores in a slug?</summary><p>Hyphens. Google treats hyphens as word separators, while underscores join words together, so hyphenated slugs are clearer for search engines and readers.</p></details><details><summary>Does this tool handle accented letters?</summary><p>Yes. Accented characters such as é, ü and ñ are converted to their plain equivalents (e, u, n) so the slug stays URL-safe.</p></details><details><summary>Can I generate slugs in bulk?</summary><p>Yes — paste one title per line and you will get one slug per line, ready to copy into a spreadsheet or CMS.</p></details><details><summary>Is my text uploaded anywhere?</summary><p>No. Slug generation happens entirely in your browser with JavaScript. Nothing you type leaves your device.</p></details>
+    </div></section>
+  </div>
+</main>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+    <div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+    <div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+    <div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+  </div>
+  <nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 67 free online tools, no signup</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub</a></nav>
+  <div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+<script>
+
+(function(){
+  var stop={the:1,a:1,an:1,and:1,or:1,of:1,to:1,in:1,on:1,for:1,with:1,is:1,are:1,at:1,by:1,from:1,as:1,it:1,this:1,that:1};
+  function slugify(line,sep,rmStop,max){
+    var s=line.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
+    var words=s?s.split(/\s+/):[];
+    if(rmStop)words=words.filter(function(w){return !stop[w];});
+    var out=words.join(sep);
+    if(max>0&&out.length>max){out=out.slice(0,max);var i=out.lastIndexOf(sep);if(i>0)out=out.slice(0,i);out=out.replace(new RegExp('\\'+sep+'+$'),'');}
+    return out;
+  }
+  function run(){
+    var sep=document.getElementById('sgSep').value,rm=document.getElementById('sgStop').value==='1',max=parseInt(document.getElementById('sgMax').value,10)||0;
+    var lines=document.getElementById('sgIn').value.split(/\n/);
+    var out=lines.map(function(l){return slugify(l,sep,rm,max);}).filter(function(x){return x;});
+    document.getElementById('sgOut').textContent=out.length?out.join('\n'):'Your slug will appear here…';
+    document.getElementById('sgStatus').textContent=out.length?out.length+' slug'+(out.length>1?'s':'')+' generated.':'';
+  }
+  ['sgIn','sgSep','sgStop','sgMax'].forEach(function(id){document.getElementById(id).addEventListener('input',run);});
+  document.getElementById('sgCopy').addEventListener('click',function(){
+    var t=document.getElementById('sgOut').textContent;
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){document.getElementById('sgStatus').textContent='Copied to clipboard.';});
+  });
+  document.getElementById('sgClear').addEventListener('click',function(){document.getElementById('sgIn').value='';run();});
+  run();
+})();
+
+</script>
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:14px 20px;z-index:9999;font-size:14px;box-shadow:0 -2px 10px rgba(0,0,0,.3);font-family:inherit;">
+  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+    <span>We use cookies for analytics. <a href="/zaptools/privacy.html" style="color:#7aa2ff;">Learn more</a></span>
+    <button onclick="acceptCookies()" style="background:#4f7cff;color:#fff;border:none;padding:8px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:14px;">Accept</button>
+  </div>
+</div>
+<script>
+(function(){try{if(!localStorage.getItem('cookie-consent'))document.getElementById('cookie-banner').style.display='block';window.acceptCookies=function(){try{localStorage.setItem('cookie-consent','accepted');}catch(e){}document.getElementById('cookie-banner').style.display='none';};}catch(e){}})();
+</script>
+</body>
+</html>
