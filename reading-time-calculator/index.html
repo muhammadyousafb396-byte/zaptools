@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EZX4NHP5R1');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading Time Calculator — How Long Will It Take to Read?</title>
+  <meta name="description" content="Paste any text to estimate reading time and speaking time instantly. Adjustable reading speed, word count and page estimate — free, no signup.">
+  <meta name="keywords" content="reading time calculator, how long to read, speaking time calculator, words per minute, read time estimator">
+  <meta property="og:title" content="Reading Time Calculator — How Long Will It Take to Read?">
+  <meta property="og:description" content="Paste any text to estimate reading time and speaking time instantly. Adjustable reading speed, word count and page estimate — free, no signup.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/reading-time-calculator/">
+  <meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Reading Time Calculator — How Long Will It Take to Read?">
+  <meta name="twitter:description" content="Paste any text to estimate reading time and speaking time instantly. Adjustable reading speed, word count and page estimate — free, no signup.">
+  <link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+  <link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/reading-time-calculator/">
+  <link rel="stylesheet" href="/zaptools/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},
+    {"@type":"ListItem","position":2,"name":"Reading Time Calculator","item":"https://muhammadyousafb396-byte.github.io/zaptools/reading-time-calculator/"}]}
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is an average reading speed?", "acceptedAnswer": {"@type": "Answer", "text": "Most adults read around 200 words per minute for everyday non-fiction. Skimming can be much faster, while technical or unfamiliar material is usually slower."}}, {"@type": "Question", "name": "How fast do people read aloud?", "acceptedAnswer": {"@type": "Answer", "text": "A comfortable speaking pace is about 130 to 150 words per minute. Presenters often aim near 150, while audiobook narration is closer to 150 to 160."}}, {"@type": "Question", "name": "How many words are on a page?", "acceptedAnswer": {"@type": "Answer", "text": "A typical double-spaced page holds about 250 words and a single-spaced page about 500. This tool uses 500 words per page for its estimate."}}, {"@type": "Question", "name": "Is my text uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculation happens entirely in your browser with JavaScript. Nothing you paste leaves your device."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Reading Time Calculator", "url": "https://muhammadyousafb396-byte.github.io/zaptools/reading-time-calculator/", "description": "Paste any text to estimate reading time and speaking time instantly. Adjustable reading speed, word count and page estimate \u2014 free, no signup.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+  <a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+  <section class="tool-hero"><div class="container">
+    <h1>Reading Time Calculator</h1>
+    <p>Paste your text and see exactly how long it takes to read or present aloud.</p>
+  </div></section>
+  <div class="container">
+    <p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Reading Time Calculator</p>
+    <section class="tool-box" aria-label="Reading Time Calculator tool">
+      <div class="field"><label for="rtIn">Paste your text</label>
+      <textarea id="rtIn" rows="8" placeholder="Paste an article, essay, script or blog post here…">Reading time helps readers decide whether to start now or save an article for later. Writers, teachers and video creators use it to plan how long a piece will take to read aloud or present on camera.</textarea></div>
+      <div class="form-row" style="margin-top:14px">
+        <div class="field"><label for="rtSpeed">Reading speed</label><select id="rtSpeed"><option value="150">Slow — 150 words/min</option><option value="200" selected>Average — 200 words/min</option><option value="250">Fast — 250 words/min</option><option value="300">Very fast — 300 words/min</option></select></div>
+        <div class="field"><label for="rtSpeak">Speaking speed (words/min)</label><input type="number" id="rtSpeak" value="150" min="60" max="300" step="5"></div>
+      </div>
+      <div class="result-box" id="rtOut" role="status"></div>
+      <div class="form-row" style="margin-top:14px"><button class="btn btn-grad" id="rtCopy">Copy Result</button><button class="btn btn-ghost" id="rtClear">Clear</button></div>
+      <p class="status" id="rtStatus"></p>
+    </section>
+    <section class="prose">
+      <h2>How reading time is calculated</h2>
+      <p>This calculator counts the words in your text and divides by a reading speed. Most adults read non-fiction at roughly <strong>200 words per minute</strong>, while reading aloud for a video, podcast or presentation is slower, usually around 130–150 words per minute. Pick the speed that matches your audience and the estimate updates instantly.</p>
+      <h3>Where reading time helps</h3>
+      <ul><li>Blog posts — a "5 min read" label sets honest expectations and can lift completion rates.</li><li>Video scripts — check your script length before recording, not after.</li><li>Essays and speeches — confirm you are inside the time limit before the day arrives.</li><li>Study planning — split long chapters into realistic reading sessions.</li></ul>
+      <p>Pair it with our <a href="/zaptools/word-counter/">Word Counter</a> for detailed text statistics and the <a href="/zaptools/text-summarizer/">Text Summarizer</a> when a piece is too long. Everything runs in your browser; your text is never uploaded.</p>
+    </section>
+    <section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose">
+<details><summary>What is an average reading speed?</summary><p>Most adults read around 200 words per minute for everyday non-fiction. Skimming can be much faster, while technical or unfamiliar material is usually slower.</p></details><details><summary>How fast do people read aloud?</summary><p>A comfortable speaking pace is about 130 to 150 words per minute. Presenters often aim near 150, while audiobook narration is closer to 150 to 160.</p></details><details><summary>How many words are on a page?</summary><p>A typical double-spaced page holds about 250 words and a single-spaced page about 500. This tool uses 500 words per page for its estimate.</p></details><details><summary>Is my text uploaded anywhere?</summary><p>No. The calculation happens entirely in your browser with JavaScript. Nothing you paste leaves your device.</p></details>
+    </div></section>
+  </div>
+</main>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+    <div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+    <div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+    <div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+  </div>
+  <nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 73 free online tools, no signup</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub</a></nav>
+  <div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+<script>
+(function(){
+  function fmt(mins){
+    if(mins<=0)return '0 sec';
+    var total=Math.round(mins*60),h=Math.floor(total/3600),m=Math.floor((total%3600)/60),s=total%60,parts=[];
+    if(h)parts.push(h+' hr');
+    if(m)parts.push(m+' min');
+    if(s||!parts.length)parts.push(s+' sec');
+    return parts.join(' ');
+  }
+  function run(){
+    var text=document.getElementById('rtIn').value;
+    var words=(text.match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu)||[]).length;
+    var chars=text.length;
+    var sentences=(text.match(/[^.!?]+[.!?]+/g)||[]).length;
+    var wpm=parseInt(document.getElementById('rtSpeed').value,10)||200;
+    var speak=Math.max(60,parseInt(document.getElementById('rtSpeak').value,10)||150);
+    var read=words/wpm,talk=words/speak,pages=words/500;
+    document.getElementById('rtOut').innerHTML=
+      '<strong>Reading time: '+fmt(read)+'</strong> at '+wpm+' words/min<br>'+
+      'Speaking time: '+fmt(talk)+' at '+speak+' words/min<br>'+
+      words.toLocaleString()+' words · '+chars.toLocaleString()+' characters · '+sentences.toLocaleString()+' sentences · about '+pages.toFixed(1)+' single-spaced pages';
+    document.getElementById('rtStatus').textContent=words?('Estimated read: '+fmt(read)+'.'):'Paste some text to calculate.';
+  }
+  ['rtIn','rtSpeed','rtSpeak'].forEach(function(id){document.getElementById(id).addEventListener('input',run);});
+  document.getElementById('rtCopy').addEventListener('click',function(){
+    var t=document.getElementById('rtOut').innerText;
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){document.getElementById('rtStatus').textContent='Copied to clipboard.';});
+  });
+  document.getElementById('rtClear').addEventListener('click',function(){document.getElementById('rtIn').value='';run();});
+  run();
+})();
+</script>
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:14px 20px;z-index:9999;font-size:14px;box-shadow:0 -2px 10px rgba(0,0,0,.3);font-family:inherit;">
+  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+    <span>We use cookies for analytics. <a href="/zaptools/privacy.html" style="color:#7aa2ff;">Learn more</a></span>
+    <button onclick="acceptCookies()" style="background:#4f7cff;color:#fff;border:none;padding:8px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:14px;">Accept</button>
+  </div>
+</div>
+<script>
+(function(){try{if(!localStorage.getItem('cookie-consent'))document.getElementById('cookie-banner').style.display='block';window.acceptCookies=function(){try{localStorage.setItem('cookie-consent','accepted');}catch(e){}document.getElementById('cookie-banner').style.display='none';};}catch(e){}})();
+</script>
+</body>
+</html>
