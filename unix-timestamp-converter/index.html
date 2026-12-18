@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EZX4NHP5R1');</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unix Timestamp Converter — Epoch to Date & Date to Epoch Free</title><meta name="description" content="Convert Unix timestamps to dates and dates back to epoch seconds or milliseconds. Live current timestamp, UTC, local time and ISO 8601, free."><meta name="keywords" content="unix timestamp converter, epoch converter, timestamp to date, date to epoch, unix time">
+<meta property="og:title" content="Unix Timestamp Converter — Epoch to Date & Date to Epoch Free"><meta property="og:description" content="Convert Unix timestamps to dates and dates back to epoch seconds or milliseconds. Live current timestamp, UTC, local time and ISO 8601, free."><meta property="og:type" content="website">
+<meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/unix-timestamp-converter/">
+<meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Unix Timestamp Converter — Epoch to Date & Date to Epoch Free"><meta name="twitter:description" content="Convert Unix timestamps to dates and dates back to epoch seconds or milliseconds. Live current timestamp, UTC, local time and ISO 8601, free.">
+<link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+<link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/unix-timestamp-converter/">
+<link rel="stylesheet" href="/zaptools/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},{"@type":"ListItem","position":2,"name":"Unix Timestamp Converter","item":"https://muhammadyousafb396-byte.github.io/zaptools/unix-timestamp-converter/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a Unix timestamp?", "acceptedAnswer": {"@type": "Answer", "text": "It is the number of seconds since 1 January 1970 at 00:00:00 UTC, not counting leap seconds. It identifies one instant worldwide, independent of timezone."}}, {"@type": "Question", "name": "How do I know if my value is seconds or milliseconds?", "acceptedAnswer": {"@type": "Answer", "text": "Count the digits: current timestamps are 10 digits in seconds and 13 digits in milliseconds. The auto-detect option uses that size difference for you."}}, {"@type": "Question", "name": "Why does the same timestamp show different times?", "acceptedAnswer": {"@type": "Answer", "text": "Because the instant is fixed but clock readings depend on timezone. This page shows your local time and UTC side by side so you can see both."}}, {"@type": "Question", "name": "Is my data uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The conversion happens entirely in your browser with JavaScript."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Unix Timestamp Converter","url":"https://muhammadyousafb396-byte.github.io/zaptools/unix-timestamp-converter/","description":"Convert Unix timestamps to dates and dates back to epoch seconds or milliseconds. Live current timestamp, UTC, local time and ISO 8601, free.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+  <a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+<section class="tool-hero"><div class="container"><h1>Unix Timestamp Converter</h1><p>Turn epoch seconds or milliseconds into a readable date — and any date back into a timestamp.</p></div></section>
+<div class="container"><p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Unix Timestamp Converter</p>
+<section class="tool-box" aria-label="Unix Timestamp Converter tool">
+<div class="result-box" id="tNow" role="status" style="text-align:center;font-family:monospace;font-size:1.15rem"></div>
+<h3 style="margin:22px 0 10px">Timestamp to date</h3>
+<div class="form-row">
+<div class="field" style="flex:2"><label for="tInput">Unix timestamp</label><input type="number" id="tInput" step="any" placeholder="e.g. 1700000000"></div>
+<div class="field"><label for="tUnit">Unit</label><select id="tUnit"><option value="auto">Auto-detect</option><option value="s">Seconds</option><option value="ms">Milliseconds</option></select></div>
+<button class="btn btn-ghost" id="tUseNow" type="button">Use now</button>
+</div>
+<div class="result-box" id="tOut" role="status">Enter a timestamp to see the date in your timezone and UTC.</div>
+<h3 style="margin:22px 0 10px">Date to timestamp</h3>
+<div class="form-row">
+<div class="field" style="flex:2"><label for="tDate">Date and time (your timezone)</label><input type="datetime-local" id="tDate" step="1"></div>
+</div>
+<div class="result-box" id="tDateOut" role="status">Pick a date and time to get its Unix timestamp.</div>
+<p class="status" id="tStatus"></p>
+</section>
+<section class="prose"><h2>Seconds, milliseconds, and the year 2038</h2><p>A Unix timestamp counts seconds since 1 January 1970, 00:00:00 UTC. JavaScript and many APIs use milliseconds instead, which is why a value like 1700000000000 is the same moment as 1700000000 — this converter auto-detects which one you pasted by its size. The same instant is shown in your local timezone, in UTC, and in ISO 8601 format, so you can check a log line, a token expiry, or a database value without guessing which timezone it was written in.</p><h3>Quick checks</h3><ul><li>10 digits is almost always seconds; 13 digits is milliseconds.</li><li>Negative values are dates before 1970.</li><li>2147483647 is 19 January 2038 — the limit of a signed 32-bit timestamp.</li></ul><p>Pair this with our <a href="/zaptools/cron-expression-generator/">Cron Expression Generator</a> and <a href="/zaptools/date-duration/">Date Duration Calculator</a>. Everything runs in your browser; nothing is uploaded.</p></section>
+<section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose"><details><summary>What is a Unix timestamp?</summary><p>It is the number of seconds since 1 January 1970 at 00:00:00 UTC, not counting leap seconds. It identifies one instant worldwide, independent of timezone.</p></details><details><summary>How do I know if my value is seconds or milliseconds?</summary><p>Count the digits: current timestamps are 10 digits in seconds and 13 digits in milliseconds. The auto-detect option uses that size difference for you.</p></details><details><summary>Why does the same timestamp show different times?</summary><p>Because the instant is fixed but clock readings depend on timezone. This page shows your local time and UTC side by side so you can see both.</p></details><details><summary>Is my data uploaded anywhere?</summary><p>No. The conversion happens entirely in your browser with JavaScript.</p></details></div></section>
+</div></main>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+    <div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+    <div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+    <div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+  </div>
+  <nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 77 free online tools, no signup</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub</a></nav>
+  <div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+<script>(function(){
+function pad(n){return String(n).padStart(2,'0');}
+function fmt(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds());}
+function fmtUTC(d){return d.getUTCFullYear()+'-'+pad(d.getUTCMonth()+1)+'-'+pad(d.getUTCDate())+' '+pad(d.getUTCHours())+':'+pad(d.getUTCMinutes())+':'+pad(d.getUTCSeconds())+' UTC';}
+function rel(ms){var diff=ms-Date.now(),a=Math.abs(diff),u=[[31557600000,'year'],[2592000000,'month'],[86400000,'day'],[3600000,'hour'],[60000,'minute'],[1000,'second']];for(var i=0;i<u.length;i++){if(a>=u[i][0]){var n=Math.round(a/u[i][0]);return (diff<0?n+' '+u[i][1]+(n>1?'s':'')+' ago':'in '+n+' '+u[i][1]+(n>1?'s':''));}}return 'right now';}
+function tick(){var now=Date.now();document.getElementById('tNow').innerHTML='Current Unix time: <strong>'+Math.floor(now/1000)+'</strong> seconds &middot; '+now+' ms';}
+tick();setInterval(tick,1000);
+function fromTs(){var raw=document.getElementById('tInput').value.trim(),out=document.getElementById('tOut');if(raw===''){out.textContent='Enter a timestamp to see the date in your timezone and UTC.';return;}var v=Number(raw);if(!isFinite(v)){out.textContent='That is not a valid number.';return;}var unit=document.getElementById('tUnit').value;var ms=(unit==='ms'||(unit==='auto'&&Math.abs(v)>=1e12))?v:v*1000;var d=new Date(ms);if(isNaN(d.getTime())){out.textContent='That timestamp is outside the range a browser can represent.';return;}out.innerHTML='<strong>Your time:</strong> '+fmt(d)+'<br><strong>UTC:</strong> '+fmtUTC(d)+'<br><strong>ISO 8601:</strong> '+d.toISOString()+'<br><strong>Relative:</strong> '+rel(ms)+'<br><strong>Seconds:</strong> '+Math.floor(ms/1000)+' &middot; <strong>Milliseconds:</strong> '+Math.round(ms);}
+function toTs(){var v=document.getElementById('tDate').value,out=document.getElementById('tDateOut');if(!v){out.textContent='Pick a date and time to get its Unix timestamp.';return;}var d=new Date(v);if(isNaN(d.getTime())){out.textContent='That date could not be read.';return;}out.innerHTML='<strong>Seconds:</strong> '+Math.floor(d.getTime()/1000)+'<br><strong>Milliseconds:</strong> '+d.getTime()+'<br><strong>UTC:</strong> '+fmtUTC(d)+'<br><strong>ISO 8601:</strong> '+d.toISOString();}
+document.getElementById('tInput').addEventListener('input',fromTs);document.getElementById('tUnit').addEventListener('change',fromTs);
+document.getElementById('tDate').addEventListener('input',toTs);document.getElementById('tDate').addEventListener('change',toTs);
+document.getElementById('tUseNow').addEventListener('click',function(){document.getElementById('tInput').value=Math.floor(Date.now()/1000);document.getElementById('tUnit').value='s';fromTs();});
+var now=new Date();document.getElementById('tDate').value=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate())+'T'+pad(now.getHours())+':'+pad(now.getMinutes())+':'+pad(now.getSeconds());toTs();
+})();</script>
+</body>
+</html>
