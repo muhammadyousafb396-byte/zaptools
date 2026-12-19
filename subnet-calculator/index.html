@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EZX4NHP5R1');</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subnet Calculator — CIDR, Netmask & Usable Hosts</title><meta name="description" content="Calculate network and broadcast addresses, netmask, wildcard mask, usable host range and host count for any IPv4 CIDR prefix. Free, in your browser."><meta name="keywords" content="subnet calculator, cidr calculator, ip subnet calculator, netmask calculator, usable hosts">
+<meta property="og:title" content="Subnet Calculator — CIDR, Netmask & Usable Hosts"><meta property="og:description" content="Calculate network and broadcast addresses, netmask, wildcard mask, usable host range and host count for any IPv4 CIDR prefix. Free, in your browser."><meta property="og:type" content="website">
+<meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/subnet-calculator/">
+<meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Subnet Calculator — CIDR, Netmask & Usable Hosts"><meta name="twitter:description" content="Calculate network and broadcast addresses, netmask, wildcard mask, usable host range and host count for any IPv4 CIDR prefix. Free, in your browser.">
+<link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+<link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/subnet-calculator/">
+<link rel="stylesheet" href="/zaptools/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},{"@type":"ListItem","position":2,"name":"Subnet Calculator","item":"https://muhammadyousafb396-byte.github.io/zaptools/subnet-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does /24 mean?", "acceptedAnswer": {"@type": "Answer", "text": "The first 24 bits identify the network and the last 8 bits are for hosts, giving 256 addresses with 254 usable hosts and a netmask of 255.255.255.0."}}, {"@type": "Question", "name": "Why are two addresses not usable?", "acceptedAnswer": {"@type": "Answer", "text": "In a normal subnet the first address names the network itself and the last is the broadcast address, so usable hosts are the total minus two. /31 and /32 are special cases."}}, {"@type": "Question", "name": "Can I enter a dotted netmask instead of CIDR?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enter 255.255.255.0 in the prefix field and it is converted to /24 automatically."}}, {"@type": "Question", "name": "Is my IP address uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculation happens entirely in your browser with JavaScript."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Subnet Calculator","url":"https://muhammadyousafb396-byte.github.io/zaptools/subnet-calculator/","description":"Calculate network and broadcast addresses, netmask, wildcard mask, usable host range and host count for any IPv4 CIDR prefix. Free, in your browser.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+  <a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+<section class="tool-hero"><div class="container"><h1>Subnet Calculator</h1><p>Enter an IPv4 address and CIDR prefix to get the network, broadcast, netmask and usable hosts.</p></div></section>
+<div class="container"><p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Subnet Calculator</p>
+<section class="tool-box" aria-label="Subnet Calculator tool">
+<div class="form-row">
+<div class="field"><label for="sIp">IP address</label><input type="text" id="sIp" value="192.168.1.10" placeholder="192.168.1.10" autocomplete="off" spellcheck="false"></div>
+<div class="field"><label for="sCidr">CIDR prefix / netmask</label><input type="text" id="sCidr" value="/24" placeholder="/24 or 255.255.255.0" autocomplete="off" spellcheck="false"></div>
+</div>
+<div class="result-box" id="sOut" role="status"></div>
+<p class="status">Accepts a prefix like /24, a plain number like 24, or a dotted netmask like 255.255.255.0.</p>
+</section>
+<section class="prose"><h2>Network, broadcast and usable hosts in one glance</h2><p>Every IPv4 subnet is defined by a network address and a prefix length. A /24 keeps the first 24 bits for the network and leaves 8 bits for hosts, giving 256 addresses of which 254 are usable — the first is the network address and the last is the broadcast address. This subnet calculator works out the netmask, wildcard mask, network and broadcast addresses, the first and last usable host, and the total and usable host counts for any prefix from /0 to /32, including the special /31 point-to-point and /32 single-host cases.</p><h3>Common prefixes</h3><ul><li>/24 — 254 usable hosts, the typical home and office LAN.</li><li>/16 — 65,534 usable hosts, large private networks.</li><li>/30 — 2 usable hosts, classic router-to-router links.</li><li>/32 — a single host route.</li></ul><p>Working with addresses in code too? Try our <a href="/zaptools/base-converter/">Base Converter</a> and <a href="/zaptools/hash-generator/">Hash Generator</a>. Everything runs in your browser; nothing is uploaded.</p></section>
+<section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose"><details><summary>What does /24 mean?</summary><p>The first 24 bits identify the network and the last 8 bits are for hosts, giving 256 addresses with 254 usable hosts and a netmask of 255.255.255.0.</p></details><details><summary>Why are two addresses not usable?</summary><p>In a normal subnet the first address names the network itself and the last is the broadcast address, so usable hosts are the total minus two. /31 and /32 are special cases.</p></details><details><summary>Can I enter a dotted netmask instead of CIDR?</summary><p>Yes. Enter 255.255.255.0 in the prefix field and it is converted to /24 automatically.</p></details><details><summary>Is my IP address uploaded anywhere?</summary><p>No. The calculation happens entirely in your browser with JavaScript.</p></details></div></section>
+</div></main>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+    <div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+    <div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+    <div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+  </div>
+  <nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 79 free online tools, no signup</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub</a></nav>
+  <div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+<script>(function(){
+function parseIp(s){var p=s.trim().split(".");if(p.length!==4)return null;var n=0;for(var i=0;i<4;i++){if(!/^\d{1,3}$/.test(p[i]))return null;var v=parseInt(p[i],10);if(v>255)return null;n=n*256+v;}return n>>>0;}
+function fmt(n){return [(n>>>24)&255,(n>>>16)&255,(n>>>8)&255,n&255].join(".");}
+function parsePrefix(s){s=s.trim();if(s.indexOf(".")>=0){var m=parseIp(s);if(m===null)return null;var bits=0,seenZero=false;for(var i=31;i>=0;i--){if((m>>>i)&1){if(seenZero)return null;bits++;}else{seenZero=true;}}return bits;}
+var v=parseInt(s.replace(/^\//,""),10);return (isFinite(v)&&v>=0&&v<=32&&/^\/?\d{1,2}$/.test(s))?v:null;}
+function run(){var ip=parseIp(document.getElementById("sIp").value),pre=parsePrefix(document.getElementById("sCidr").value),out=document.getElementById("sOut");
+if(ip===null||pre===null){out.innerHTML="Enter a valid IPv4 address and a prefix from /0 to /32 (or a dotted netmask).";return;}
+var mask=pre===0?0:(0xFFFFFFFF<<(32-pre))>>>0,wild=(~mask)>>>0,net=(ip&mask)>>>0,bcast=(net|wild)>>>0;
+var total=Math.pow(2,32-pre),usable=pre>=31?total:total-2;
+var first=pre>=31?net:(net+1)>>>0,last=pre>=31?bcast:(bcast-1)>>>0;
+out.innerHTML="<strong>Network address:</strong> "+fmt(net)+"/"+pre+"<br><strong>Broadcast address:</strong> "+fmt(bcast)+"<br><strong>Netmask:</strong> "+fmt(mask)+" &middot; <strong>Wildcard mask:</strong> "+fmt(wild)+"<br><strong>Usable host range:</strong> "+fmt(first)+" – "+fmt(last)+"<br><strong>Total addresses:</strong> "+total.toLocaleString()+" &middot; <strong>Usable hosts:</strong> "+usable.toLocaleString();}
+["sIp","sCidr"].forEach(function(id){document.getElementById(id).addEventListener("input",run);});run();})();</script>
+</body>
+</html>
