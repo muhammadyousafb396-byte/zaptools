@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EZX4NHP5R1');</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JWT Decoder — Decode JSON Web Tokens Online Free</title><meta name="description" content="Decode a JSON Web Token (JWT) instantly: view the header, payload claims and expiry time. Free, no signup, and your token never leaves your browser."><meta name="keywords" content="jwt decoder, json web token decoder, decode jwt online, jwt payload, jwt expiry checker">
+<meta property="og:title" content="JWT Decoder — Decode JSON Web Tokens Online Free"><meta property="og:description" content="Decode a JSON Web Token (JWT) instantly: view the header, payload claims and expiry time. Free, no signup, and your token never leaves your browser."><meta property="og:type" content="website">
+<meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/jwt-decoder/">
+<meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="JWT Decoder — Decode JSON Web Tokens Online Free"><meta name="twitter:description" content="Decode a JSON Web Token (JWT) instantly: view the header, payload claims and expiry time. Free, no signup, and your token never leaves your browser.">
+<link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+<link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/jwt-decoder/">
+<link rel="stylesheet" href="/zaptools/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},{"@type":"ListItem","position":2,"name":"JWT Decoder","item":"https://muhammadyousafb396-byte.github.io/zaptools/jwt-decoder/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it safe to paste my JWT here?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 decoding runs entirely in your browser with JavaScript and nothing is sent to a server. Still, treat real tokens like passwords and avoid pasting production tokens into any website you do not trust."}}, {"@type": "Question", "name": "Does this tool verify the token signature?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only decodes the header and payload. Signature verification needs the secret or public key and must happen on your server; a decoded token with valid-looking claims can still be forged."}}, {"@type": "Question", "name": "Why does my token show as expired?", "acceptedAnswer": {"@type": "Answer", "text": "The exp claim is a Unix timestamp. If it is in the past, servers should reject the token and the user must sign in again or use a refresh token."}}, {"@type": "Question", "name": "What do sub, iat, exp and nbf mean?", "acceptedAnswer": {"@type": "Answer", "text": "sub is the subject (usually the user ID), iat is when the token was issued, exp is when it expires, and nbf is the time before which it must not be accepted."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JWT Decoder","url":"https://muhammadyousafb396-byte.github.io/zaptools/jwt-decoder/","description":"Decode a JSON Web Token (JWT) instantly: view the header, payload claims and expiry time. Free, no signup, and your token never leaves your browser.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+  <a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+<section class="tool-hero"><div class="container"><h1>JWT Decoder</h1><p>Paste a token to read its header, payload claims and expiry — privately, in your browser.</p></div></section>
+<div class="container"><p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; JWT Decoder</p>
+<section class="tool-box" aria-label="JWT Decoder tool">
+<div class="field"><label for="jwtIn">Paste your JSON Web Token (JWT)</label>
+<textarea id="jwtIn" rows="5" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.signature" autocomplete="off" spellcheck="false" style="width:100%"></textarea></div>
+<p style="margin:12px 0"><button type="button" id="jwtGo">Decode token</button> <button type="button" id="jwtSample">Load sample token</button></p>
+<div class="result-box" id="jwtStatus" role="status">Decoded header and payload will appear below. Decoding happens only in your browser — your token is never uploaded.</div>
+<div class="form-row"><div class="field"><label for="jwtHead">Header</label><textarea id="jwtHead" rows="8" readonly style="width:100%"></textarea></div>
+<div class="field"><label for="jwtPay">Payload (claims)</label><textarea id="jwtPay" rows="8" readonly style="width:100%"></textarea></div></div>
+<div class="result-box" id="jwtClaims">Expiry (exp), issued-at (iat) and not-before (nbf) times will be shown in human-readable form here.</div>
+</section>
+<section class="prose"><h2>What is inside a JWT?</h2><p>A JSON Web Token has three Base64URL-encoded parts separated by dots: a <strong>header</strong> naming the signing algorithm, a <strong>payload</strong> holding claims such as the user ID (<code>sub</code>), issued-at time (<code>iat</code>) and expiry (<code>exp</code>), and a <strong>signature</strong>. This free JWT decoder shows the first two parts as readable JSON and converts the time claims into dates you can understand, so you can quickly check whether a token has expired or carries the claims your app expects.</p><h3>Decoding is not verifying</h3><p>Anyone can decode a JWT — the payload is encoded, not encrypted — so never put passwords or secrets in one. Trust comes only from verifying the signature on your server with the correct key. Because real tokens can grant access, this tool decodes entirely in your browser and uploads nothing.</p><p>Working with other encoded data? Try our <a href="/zaptools/base64/">Base64 Encoder</a>, <a href="/zaptools/json-formatter/">JSON Formatter</a> and <a href="/zaptools/unix-timestamp-converter/">Unix Timestamp Converter</a>.</p></section>
+<section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose"><details><summary>Is it safe to paste my JWT here?</summary><p>Yes — decoding runs entirely in your browser with JavaScript and nothing is sent to a server. Still, treat real tokens like passwords and avoid pasting production tokens into any website you do not trust.</p></details><details><summary>Does this tool verify the token signature?</summary><p>No. It only decodes the header and payload. Signature verification needs the secret or public key and must happen on your server; a decoded token with valid-looking claims can still be forged.</p></details><details><summary>Why does my token show as expired?</summary><p>The exp claim is a Unix timestamp. If it is in the past, servers should reject the token and the user must sign in again or use a refresh token.</p></details><details><summary>What do sub, iat, exp and nbf mean?</summary><p>sub is the subject (usually the user ID), iat is when the token was issued, exp is when it expires, and nbf is the time before which it must not be accepted.</p></details></div></section>
+</div></main>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+    <div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+    <div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+    <div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+  </div>
+  <nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 81 free online tools, no signup</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub</a></nav>
+  <div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+<script>(function(){
+var el=function(id){return document.getElementById(id);};
+function b64url(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";var bin=atob(s);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return new TextDecoder("utf-8").decode(bytes);}
+function fmt(ts){return new Date(ts*1000).toLocaleString()+" ("+new Date(ts*1000).toISOString()+")";}
+function decode(){
+ var t=el("jwtIn").value.trim().replace(/^Bearer\s+/i,"");
+ el("jwtHead").value="";el("jwtPay").value="";
+ if(!t){el("jwtStatus").textContent="Paste a JWT above, or load the sample token to see how it works.";return;}
+ var parts=t.split(".");
+ if(parts.length!==3){el("jwtStatus").innerHTML="<strong>Not a JWT:</strong> a token has three parts separated by dots (header.payload.signature). Yours has "+parts.length+".";el("jwtClaims").textContent="";return;}
+ try{
+  var head=JSON.parse(b64url(parts[0])),pay=JSON.parse(b64url(parts[1]));
+  el("jwtHead").value=JSON.stringify(head,null,2);
+  el("jwtPay").value=JSON.stringify(pay,null,2);
+  var now=Math.floor(Date.now()/1000),notes=[];
+  if(pay.exp){notes.push("Expires (exp): <strong>"+fmt(pay.exp)+"</strong> — "+(pay.exp>now?"still valid for about "+Math.round((pay.exp-now)/60)+" more minutes.":"<strong>expired</strong> about "+Math.round((now-pay.exp)/60)+" minutes ago."));}
+  if(pay.iat)notes.push("Issued at (iat): <strong>"+fmt(pay.iat)+"</strong>.");
+  if(pay.nbf)notes.push("Not valid before (nbf): <strong>"+fmt(pay.nbf)+"</strong>"+(pay.nbf>now?" — not yet active.":"."));
+  if(head.alg)notes.push("Signing algorithm (alg): <strong>"+String(head.alg).replace(/</g,"&lt;")+"</strong>.");
+  el("jwtClaims").innerHTML=notes.length?notes.join("<br>"):"No exp, iat or nbf time claims found in this payload.";
+  el("jwtStatus").innerHTML="<strong>Decoded.</strong> Note: decoding is not verifying — this tool does not check the signature, so anyone can read (and forge) these claims. Never trust a JWT until your server verifies its signature.";
+ }catch(e){el("jwtStatus").innerHTML="<strong>Could not decode:</strong> the header or payload is not valid Base64URL-encoded JSON. Check that you pasted the complete token with no line breaks inside it.";el("jwtClaims").textContent="";}
+}
+el("jwtGo").addEventListener("click",decode);
+el("jwtIn").addEventListener("input",decode);
+el("jwtSample").addEventListener("click",function(){el("jwtIn").value="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyLCJleHAiOjE3ODk2ODgwMDB9.sample-signature";decode();});
+})();</script>
+</body>
+</html>
