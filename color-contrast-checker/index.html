@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EZX4NHP5R1');</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Color Contrast Checker — WCAG AA & AAA Ratio Test</title><meta name="description" content="Check text and background color contrast against WCAG AA and AAA accessibility ratios with a live preview. Free, instant, no signup."><meta name="keywords" content="color contrast checker, wcag contrast ratio, accessibility contrast test, aa aaa contrast checker">
+<meta property="og:title" content="Color Contrast Checker — WCAG AA & AAA Ratio Test"><meta property="og:description" content="Check text and background color contrast against WCAG AA and AAA accessibility ratios with a live preview. Free, instant, no signup."><meta property="og:type" content="website">
+<meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/color-contrast-checker/">
+<meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Color Contrast Checker — WCAG AA & AAA Ratio Test"><meta name="twitter:description" content="Check text and background color contrast against WCAG AA and AAA accessibility ratios with a live preview. Free, instant, no signup.">
+<link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+<link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/color-contrast-checker/">
+<link rel="stylesheet" href="/zaptools/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},{"@type":"ListItem","position":2,"name":"Color Contrast Checker","item":"https://muhammadyousafb396-byte.github.io/zaptools/color-contrast-checker/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What contrast ratio does WCAG AA require?", "acceptedAnswer": {"@type": "Answer", "text": "At least 4.5:1 for normal text and 3:1 for large text (about 24 px, or 19 px bold)."}}, {"@type": "Question", "name": "What is the difference between AA and AAA?", "acceptedAnswer": {"@type": "Answer", "text": "AAA is stricter: 7:1 for normal text and 4.5:1 for large text. AA is the level most websites aim for; AAA suits body text read for long periods."}}, {"@type": "Question", "name": "How is the contrast ratio calculated?", "acceptedAnswer": {"@type": "Answer", "text": "From the relative luminance of the two colors: (lighter luminance + 0.05) divided by (darker luminance + 0.05), giving a ratio between 1:1 and 21:1."}}, {"@type": "Question", "name": "Does contrast matter for large headings and buttons?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but the threshold is lower \u2014 3:1 for AA \u2014 because large, bold text stays legible at lower contrast. Purely decorative text is exempt."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Color Contrast Checker","url":"https://muhammadyousafb396-byte.github.io/zaptools/color-contrast-checker/","description":"Check text and background color contrast against WCAG AA and AAA accessibility ratios with a live preview. Free, instant, no signup.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+  <a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+<section class="tool-hero"><div class="container"><h1>Color Contrast Checker</h1><p>Test text and background colors against WCAG AA and AAA accessibility ratios.</p></div></section>
+<div class="container"><p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Color Contrast Checker</p>
+<section class="tool-box" aria-label="Color Contrast Checker tool">
+<div class="form-row"><div class="field"><label for="cFg">Text color</label><input type="color" id="cFg" value="#1a1a2e" style="height:48px;width:100%"></div>
+<div class="field"><label for="cBg">Background color</label><input type="color" id="cBg" value="#ffffff" style="height:48px;width:100%"></div></div>
+<div class="form-row"><div class="field"><label for="cFgHex">Text HEX</label><input type="text" id="cFgHex" value="#1a1a2e" maxlength="7"></div>
+<div class="field"><label for="cBgHex">Background HEX</label><input type="text" id="cBgHex" value="#ffffff" maxlength="7"></div></div>
+<div id="cPreview" style="border-radius:12px;padding:28px;text-align:center;margin:16px 0;border:1px solid #ddd"><div style="font-size:1.6rem;font-weight:700">Large heading text</div><p style="margin:8px 0 0">Normal body text — the quick brown fox jumps over the lazy dog.</p></div>
+<div class="result-box" id="cOut" role="status">Your contrast ratio will appear here.</div>
+</section>
+<section class="prose"><h2>What contrast ratio do you need?</h2><p>The Web Content Accessibility Guidelines (WCAG) measure text contrast as a ratio from 1:1 (no contrast) to 21:1 (black on white). <strong>WCAG AA</strong> requires at least <strong>4.5:1 for normal text</strong> and <strong>3:1 for large text</strong> (roughly 24 px, or 19 px bold). <strong>WCAG AAA</strong> requires 7:1 for normal text and 4.5:1 for large text.</p><p>Pick your text and background colors above and this checker instantly shows the ratio and which levels pass, so your website, slides and social graphics stay readable for everyone — including in bright sunlight on a phone.</p><p>Building a palette? Try our <a href="/zaptools/palette-generator/">Palette Generator</a>, <a href="/zaptools/color-converter/">Color Picker &amp; Converter</a> and <a href="/zaptools/css-gradient-generator/">CSS Gradient Generator</a>.</p></section>
+<script>(function(){
+var el=function(id){return document.getElementById(id);};
+function lum(hex){
+ var c=[1,3,5].map(function(i){return parseInt(hex.substr(i,2),16)/255;}).map(function(v){return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});
+ return 0.2126*c[0]+0.7152*c[1]+0.0722*c[2];
+}
+function valid(h){return /^#[0-9a-fA-F]{6}$/.test(h);}
+function calc(){
+ var fg=el("cFgHex").value.trim(), bg=el("cBgHex").value.trim();
+ if(!valid(fg)||!valid(bg)){el("cOut").textContent="Enter valid HEX colors like #1a1a2e and #ffffff.";return;}
+ el("cFg").value=fg; el("cBg").value=bg;
+ var p=el("cPreview"); p.style.color=fg; p.style.background=bg;
+ var l1=lum(fg),l2=lum(bg), ratio=(Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
+ function badge(label,need){return label+": <strong>"+(ratio>=need?"Pass":"Fail")+"</strong> (needs "+need+":1)";}
+ el("cOut").innerHTML="Contrast ratio: <strong>"+ratio.toFixed(2)+":1</strong><br>"+badge("AA normal text",4.5)+" &middot; "+badge("AA large text",3)+"<br>"+badge("AAA normal text",7)+" &middot; "+badge("AAA large text",4.5);
+}
+el("cFg").addEventListener("input",function(){el("cFgHex").value=el("cFg").value;calc();});
+el("cBg").addEventListener("input",function(){el("cBgHex").value=el("cBg").value;calc();});
+["cFgHex","cBgHex"].forEach(function(id){el(id).addEventListener("input",calc);});
+calc();})();</script>
+<section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose"><details><summary>What contrast ratio does WCAG AA require?</summary><p>At least 4.5:1 for normal text and 3:1 for large text (about 24 px, or 19 px bold).</p></details><details><summary>What is the difference between AA and AAA?</summary><p>AAA is stricter: 7:1 for normal text and 4.5:1 for large text. AA is the level most websites aim for; AAA suits body text read for long periods.</p></details><details><summary>How is the contrast ratio calculated?</summary><p>From the relative luminance of the two colors: (lighter luminance + 0.05) divided by (darker luminance + 0.05), giving a ratio between 1:1 and 21:1.</p></details><details><summary>Does contrast matter for large headings and buttons?</summary><p>Yes, but the threshold is lower — 3:1 for AA — because large, bold text stays legible at lower contrast. Purely decorative text is exempt.</p></details></div></section>
+</div></main>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+    <div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+    <div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+    <div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+  </div>
+  <nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 83 free online tools, no signup</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub</a></nav>
+  <div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+</body>
+</html>
