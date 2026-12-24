@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EZX4NHP5R1');</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tile Calculator — How Many Tiles Do I Need?</title><meta name="description" content="Calculate how many floor or wall tiles and boxes you need from room size, tile size and waste allowance, with optional cost. Free, no signup."><meta name="keywords" content="tile calculator, how many tiles do i need, tiles per box calculator, floor tile calculator, tile waste allowance">
+<meta property="og:title" content="Tile Calculator — How Many Tiles Do I Need?"><meta property="og:description" content="Calculate how many floor or wall tiles and boxes you need from room size, tile size and waste allowance, with optional cost. Free, no signup."><meta property="og:type" content="website">
+<meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/tile-calculator/">
+<meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Tile Calculator — How Many Tiles Do I Need?"><meta name="twitter:description" content="Calculate how many floor or wall tiles and boxes you need from room size, tile size and waste allowance, with optional cost. Free, no signup.">
+<link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+<link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/tile-calculator/">
+<link rel="stylesheet" href="/zaptools/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://muhammadyousafb396-byte.github.io/zaptools/"}, {"@type": "ListItem", "position": 2, "name": "Tile Calculator", "item": "https://muhammadyousafb396-byte.github.io/zaptools/tile-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many tiles do I need for a 4 m x 3 m room?", "acceptedAnswer": {"@type": "Answer", "text": "The room is 12 m\u00b2. With 60x60 cm tiles (0.36 m\u00b2 each) that is about 34 tiles, or 37 tiles with a 10% waste allowance \u2014 10 boxes of 4."}}, {"@type": "Question", "name": "How much extra tile should I buy for waste?", "acceptedAnswer": {"@type": "Answer", "text": "Add about 10% for a straight grid layout, 15% for diagonal or herringbone patterns, and up to 20% in small or awkwardly shaped rooms."}}, {"@type": "Question", "name": "Should tile size be in cm or inches?", "acceptedAnswer": {"@type": "Answer", "text": "Use centimetres with room sizes in metres, or inches with room sizes in feet. The calculator converts for you based on the unit you pick."}}, {"@type": "Question", "name": "Why keep a spare box of tiles?", "acceptedAnswer": {"@type": "Answer", "text": "Tile shades and sizes vary slightly between production batches. A spare box from the same batch lets you replace a cracked tile years later with an exact match."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tile Calculator", "url": "https://muhammadyousafb396-byte.github.io/zaptools/tile-calculator/", "description": "Calculate how many floor or wall tiles and boxes you need from room size, tile size and waste allowance, with optional cost. Free, no signup.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+  <a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+<section class="tool-hero"><div class="container"><h1>Tile Calculator</h1><p>Work out exactly how many tiles and boxes your floor or wall needs — including waste for cuts and breakage.</p></div></section>
+<div class="container"><p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Tile Calculator</p>
+<section class="tool-box" aria-label="Tile Calculator tool">
+<div class="form-row"><div class="field"><label for="tLen">Room length</label><input type="number" id="tLen" value="4" min="0" step="any"></div>
+<div class="field"><label for="tWid">Room width</label><input type="number" id="tWid" value="3" min="0" step="any"></div>
+<div class="field"><label for="tUnit">Unit</label><select id="tUnit"><option value="m">Metres</option><option value="ft">Feet</option></select></div></div>
+<div class="form-row"><div class="field"><label for="tTileL">Tile length (cm / inches)</label><input type="number" id="tTileL" value="60" min="0" step="any"></div>
+<div class="field"><label for="tTileW">Tile width (cm / inches)</label><input type="number" id="tTileW" value="60" min="0" step="any"></div>
+<div class="field"><label for="tPerBox">Tiles per box</label><input type="number" id="tPerBox" value="4" min="1" step="1"></div></div>
+<div class="form-row"><div class="field"><label for="tWaste">Waste allowance % (cuts &amp; breakage)</label><input type="number" id="tWaste" value="10" min="0" max="50" step="1"></div>
+<div class="field"><label for="tPrice">Price per box (optional)</label><input type="number" id="tPrice" value="" min="0" step="any" placeholder="e.g. 25"></div></div>
+<div class="result-box" id="tOut" role="status">Your tile estimate will appear here.</div>
+</section>
+<script>(function(){
+var el=function(id){return document.getElementById(id);};
+function calc(){
+ var L=parseFloat(el("tLen").value),W=parseFloat(el("tWid").value),tl=parseFloat(el("tTileL").value),tw=parseFloat(el("tTileW").value);
+ var perBox=parseFloat(el("tPerBox").value),waste=parseFloat(el("tWaste").value)||0,price=parseFloat(el("tPrice").value);
+ var metric=el("tUnit").value==="m";
+ if(!(L>0)||!(W>0)||!(tl>0)||!(tw>0)||!(perBox>=1)){el("tOut").textContent="Enter the room size, tile size and tiles per box.";return;}
+ var room=L*W, tileArea=metric?(tl/100)*(tw/100):(tl/12)*(tw/12);
+ var exact=room/tileArea, withWaste=Math.ceil(exact*(1+waste/100)), boxes=Math.ceil(withWaste/perBox);
+ var unit=metric?"m\u00B2":"sq ft";
+ var html="Room area: <strong>"+room.toFixed(2)+" "+unit+"</strong>. One tile covers "+tileArea.toFixed(3)+" "+unit+", so you need <strong>"+withWaste+" tiles</strong> including "+waste+"% waste ("+Math.ceil(exact)+" without waste) = <strong>"+boxes+" box"+(boxes>1?"es":"")+"</strong> of "+perBox+".";
+ if(price>0)html+=" Estimated tile cost: <strong>"+(boxes*price).toFixed(2)+"</strong>.";
+ html+=" Keep one spare box from the same batch for future repairs — shades vary between batches.";
+ el("tOut").innerHTML=html;
+}
+["tLen","tWid","tUnit","tTileL","tTileW","tPerBox","tWaste","tPrice"].forEach(function(id){el(id).addEventListener("input",calc);el(id).addEventListener("change",calc);});
+calc();})();</script>
+<section class="prose"><h2>How many tiles do I need?</h2><p>Divide the room area by the area of one tile, then add a <strong>waste allowance</strong>: about 10% for straight layouts, 15% for diagonal or herringbone patterns, and more in small rooms with many cuts. Round up to whole boxes — tiles are sold by the box, and a part-used box from the same batch is your insurance against a cracked tile later.</p><h3>Before you order</h3><ul><li>Measure the room in two places; walls are rarely perfectly square, so use the larger measurement.</li><li>Check the <strong>batch / shade number</strong> matches on every box.</li><li>Large-format tiles (60x60 cm and up) need a flat floor and back-buttering to avoid hollow spots.</li></ul><p>Planning the rest of the room? Try our <a href="/zaptools/paint-calculator/">Paint Calculator</a>, <a href="/zaptools/electricity-cost-calculator/">Electricity Cost Calculator</a> and <a href="/zaptools/unit-converter/">Unit Converter</a>.</p></section>
+
+<section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose"><details><summary>How many tiles do I need for a 4 m x 3 m room?</summary><p>The room is 12 m². With 60x60 cm tiles (0.36 m² each) that is about 34 tiles, or 37 tiles with a 10% waste allowance — 10 boxes of 4.</p></details><details><summary>How much extra tile should I buy for waste?</summary><p>Add about 10% for a straight grid layout, 15% for diagonal or herringbone patterns, and up to 20% in small or awkwardly shaped rooms.</p></details><details><summary>Should tile size be in cm or inches?</summary><p>Use centimetres with room sizes in metres, or inches with room sizes in feet. The calculator converts for you based on the unit you pick.</p></details><details><summary>Why keep a spare box of tiles?</summary><p>Tile shades and sizes vary slightly between production batches. A spare box from the same batch lets you replace a cracked tile years later with an exact match.</p></details></div></section>
+</div></main>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+    <div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+    <div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+    <div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+  </div>
+  <nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 87 free online tools, no signup</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub</a></nav>
+  <div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+</body>
+</html>
