@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EZX4NHP5R1');</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mortgage Calculator — Monthly Payment, Taxes &amp; Amortization</title>
+<meta name="description" content="Estimate your monthly mortgage payment with home price, down payment, interest rate, property tax, insurance and HOA. See total interest and a yearly amortization breakdown. Free, no signup.">
+<meta name="keywords" content="mortgage calculator, monthly mortgage payment calculator, home loan calculator, mortgage amortization calculator, house payment calculator">
+<meta property="og:title" content="Mortgage Calculator — Monthly Payment, Taxes &amp; Amortization"><meta property="og:description" content="Estimate your monthly mortgage payment, total interest and yearly amortization. Free, no signup, runs in your browser.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/mortgage-calculator/">
+<meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Mortgage Calculator — Monthly Payment, Taxes &amp; Amortization"><meta name="twitter:description" content="Estimate your monthly mortgage payment, total interest and yearly amortization. Free, no signup.">
+<link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+<link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/mortgage-calculator/">
+<link rel="stylesheet" href="/zaptools/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},{"@type":"ListItem","position":2,"name":"Mortgage Calculator","item":"https://muhammadyousafb396-byte.github.io/zaptools/mortgage-calculator/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is included in a monthly mortgage payment?","acceptedAnswer":{"@type":"Answer","text":"Usually principal and interest on the loan, plus property taxes and homeowners insurance collected monthly in escrow. HOA dues and private mortgage insurance (PMI) may also be added."}},{"@type":"Question","name":"How does a bigger down payment help?","acceptedAnswer":{"@type":"Answer","text":"A larger down payment means you borrow less, so your monthly principal and interest payment and total interest fall. Putting down at least 20% also usually avoids PMI on a conventional loan."}},{"@type":"Question","name":"Is a 15-year or 30-year mortgage better?","acceptedAnswer":{"@type":"Answer","text":"A 15-year loan has higher monthly payments but much less total interest and builds equity faster. A 30-year loan keeps payments lower and leaves more cash free each month. Try both terms above to compare."}},{"@type":"Question","name":"Does this calculator show my exact lender payment?","acceptedAnswer":{"@type":"Answer","text":"No. It is an estimate based on the figures you enter. Your lender quote also reflects your credit profile, loan type, points, closing costs and exact tax and insurance amounts."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Mortgage Calculator","url":"https://muhammadyousafb396-byte.github.io/zaptools/mortgage-calculator/","description":"Estimate your monthly mortgage payment, total interest and yearly amortization. Free, no signup.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+<a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+<nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+<section class="tool-hero"><div class="container"><h1>Mortgage Calculator</h1><p>Work out your true monthly house payment — principal, interest, taxes, insurance and HOA — plus total interest and a year-by-year payoff breakdown.</p></div></section>
+<div class="container">
+<p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Mortgage Calculator</p>
+<section class="tool-box" aria-label="Mortgage Calculator tool">
+<div class="form-row">
+<div class="field"><label for="mcPrice">Home price ($)</label><input type="number" id="mcPrice" value="400000" min="0" step="any"></div>
+<div class="field"><label for="mcDown">Down payment ($)</label><input type="number" id="mcDown" value="80000" min="0" step="any"></div>
+<div class="field"><label for="mcRate">Interest rate (% per year)</label><input type="number" id="mcRate" value="6.5" min="0" step="any"></div>
+<div class="field"><label for="mcTerm">Loan term (years)</label><input type="number" id="mcTerm" value="30" min="1" max="50" step="1"></div>
+</div>
+<div class="form-row">
+<div class="field"><label for="mcTax">Property tax ($ per year)</label><input type="number" id="mcTax" value="4800" min="0" step="any"></div>
+<div class="field"><label for="mcIns">Home insurance ($ per year)</label><input type="number" id="mcIns" value="1800" min="0" step="any"></div>
+<div class="field"><label for="mcHoa">HOA dues ($ per month)</label><input type="number" id="mcHoa" value="0" min="0" step="any"></div>
+<div class="field"><label for="mcPmi">PMI ($ per month, if any)</label><input type="number" id="mcPmi" value="0" min="0" step="any"></div>
+</div>
+<div class="result-box" id="mcResult" role="status"></div>
+<p class="status" id="mcStatus"></p>
+<div style="overflow-x:auto"><table class="rates" id="mcTable" aria-label="Yearly amortization breakdown"></table></div>
+</section>
+<section class="prose"><h2>How the monthly payment is calculated</h2><p>Your <strong>loan amount</strong> is the home price minus your down payment. The monthly <strong>principal and interest</strong> payment uses the standard amortization formula, spreading that loan plus interest evenly over the term: each month you pay interest on the remaining balance first, and the rest reduces the principal. Early payments are mostly interest; later payments are mostly principal — the yearly table above shows that shift. Property tax and insurance are divided by 12 and added, along with any HOA dues and PMI, to give the full monthly amount most lenders quote.</p>
+<h3>Ways to lower the payment</h3><p>A bigger down payment, a lower rate, or a longer term all reduce the monthly figure, though a longer term increases total interest. Compare scenarios by changing one number at a time. For other borrowing, try our <a href="/zaptools/loan-calculator/">Loan / EMI Calculator</a>; to see how savings grow instead, use the <a href="/zaptools/compound-interest/">Compound Interest Calculator</a>, and check an investment with the <a href="/zaptools/roi-calculator/">ROI Calculator</a>.</p></section>
+<section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose">
+<details><summary>What is included in a monthly mortgage payment?</summary><p>Usually principal and interest on the loan, plus property taxes and homeowners insurance collected monthly in escrow. HOA dues and private mortgage insurance (PMI) may also be added.</p></details>
+<details><summary>How does a bigger down payment help?</summary><p>A larger down payment means you borrow less, so your monthly principal and interest payment and total interest fall. Putting down at least 20% also usually avoids PMI on a conventional loan.</p></details>
+<details><summary>Is a 15-year or 30-year mortgage better?</summary><p>A 15-year loan has higher monthly payments but much less total interest and builds equity faster. A 30-year loan keeps payments lower and leaves more cash free each month. Try both terms above to compare.</p></details>
+<details><summary>Does this calculator show my exact lender payment?</summary><p>No. It is an estimate based on the figures you enter. Your lender quote also reflects your credit profile, loan type, points, closing costs and exact tax and insurance amounts.</p></details>
+</div></section>
+</div></main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+<div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+<div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+<div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+</div>
+<nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 97 free online tools, no signup</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub</a></nav>
+<div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+<script>(function(){
+function money(v){return '$'+v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function num(id){return parseFloat(document.getElementById(id).value);}
+function run(){
+ var box=document.getElementById('mcResult'),st=document.getElementById('mcStatus'),tbl=document.getElementById('mcTable');
+ var price=num('mcPrice'),down=num('mcDown'),rate=num('mcRate'),term=num('mcTerm');
+ var tax=num('mcTax')||0,ins=num('mcIns')||0,hoa=num('mcHoa')||0,pmi=num('mcPmi')||0;
+ if(!(price>0)||isNaN(down)||down<0||isNaN(rate)||rate<0||!(term>=1)){
+   box.textContent='Enter a home price above 0, a down payment of 0 or more, an interest rate of 0 or more, and a term of at least 1 year.';
+   st.textContent='';tbl.innerHTML='';return;
+ }
+ if(down>=price){box.textContent='Your down payment covers the whole home price — no mortgage needed.';st.textContent='';tbl.innerHTML='';return;}
+ var loan=price-down,months=Math.round(term*12),r=rate/100/12;
+ var pi=r>0?loan*r/(1-Math.pow(1+r,-months)):loan/months;
+ var taxM=tax/12,insM=ins/12,total=pi+taxM+insM+hoa+pmi;
+ var totalInterest=pi*months-loan;
+ var payoff=new Date();payoff.setMonth(payoff.getMonth()+months);
+ var downPct=(down/price*100).toFixed(1);
+ box.innerHTML='<strong>Monthly payment: '+money(total)+'</strong><br>'+
+  'Principal &amp; interest: '+money(pi)+' &nbsp; Property tax: '+money(taxM)+' &nbsp; Insurance: '+money(insM)+
+  (hoa>0?' &nbsp; HOA: '+money(hoa):'')+(pmi>0?' &nbsp; PMI: '+money(pmi):'')+'<br>'+
+  '<strong>Loan amount:</strong> '+money(loan)+' ('+downPct+'% down) &nbsp; <strong>Total interest:</strong> '+money(totalInterest)+'<br>'+
+  '<strong>Total of '+months+' payments (principal &amp; interest):</strong> '+money(pi*months)+' &nbsp; <strong>Payoff date:</strong> '+payoff.toLocaleDateString(undefined,{month:'long',year:'numeric'});
+ st.textContent=downPct<20?'Down payment is under 20% — many lenders require PMI until you reach 20% equity. Add an estimated PMI amount above if it applies.':'Estimate only — your lender quote may differ. Nothing you type leaves your browser.';
+ var bal=loan,rows='<tr><th>Year</th><th>Principal paid</th><th>Interest paid</th><th>Balance left</th></tr>';
+ for(var y=1;y<=Math.ceil(months/12);y++){
+   var pYear=0,iYear=0;
+   for(var m=0;m<12&&bal>0.005;m++){
+     var interest=bal*r,principal=Math.min(pi-interest,bal);
+     if(principal<0)principal=0;
+     bal-=principal;pYear+=principal;iYear+=interest;
+   }
+   rows+='<tr><td>'+y+'</td><td>'+money(pYear)+'</td><td>'+money(iYear)+'</td><td>'+money(Math.max(bal,0))+'</td></tr>';
+ }
+ tbl.innerHTML=rows;
+}
+['mcPrice','mcDown','mcRate','mcTerm','mcTax','mcIns','mcHoa','mcPmi'].forEach(function(id){
+ document.getElementById(id).addEventListener('input',run);
+});
+run();
+})();</script>
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:14px 20px;z-index:9999;font-size:14px;box-shadow:0 -2px 10px rgba(0,0,0,.3);font-family:inherit;"><div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;"><span>We use cookies for analytics. <a href="/zaptools/privacy.html" style="color:#7aa2ff;">Learn more</a></span><button onclick="acceptCookies()" style="background:#4f7cff;color:#fff;border:none;padding:8px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:14px;">Accept</button></div></div>
+<script>(function(){try{if(!localStorage.getItem('cookie-consent'))document.getElementById('cookie-banner').style.display='block';window.acceptCookies=function(){try{localStorage.setItem('cookie-consent','accepted');}catch(e){}document.getElementById('cookie-banner').style.display='none';};}catch(e){}})();</script>
+</body></html>
