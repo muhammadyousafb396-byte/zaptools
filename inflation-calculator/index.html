@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZX4NHP5R1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EZX4NHP5R1');</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inflation Calculator — Future Cost &amp; Purchasing Power</title>
+<meta name="description" content="See what inflation does to your money: the future cost of today's amount, how much purchasing power cash loses, and a year-by-year table at any inflation rate. Free, no signup.">
+<meta name="keywords" content="inflation calculator, purchasing power calculator, future value inflation, cost of living calculator, money inflation calculator">
+<meta property="og:title" content="Inflation Calculator — Future Cost &amp; Purchasing Power"><meta property="og:description" content="Work out the future cost of today's money and how much purchasing power inflation takes away. Free, no signup, runs in your browser.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://muhammadyousafb396-byte.github.io/zaptools/inflation-calculator/">
+<meta property="og:image" content="https://muhammadyousafb396-byte.github.io/zaptools/assets/og-cover.png">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Inflation Calculator — Future Cost &amp; Purchasing Power"><meta name="twitter:description" content="Future cost and purchasing-power loss at any inflation rate, with a year-by-year table. Free, no signup.">
+<link rel="icon" type="image/png" href="/zaptools/assets/favicon.png">
+<link rel="canonical" href="https://muhammadyousafb396-byte.github.io/zaptools/inflation-calculator/">
+<link rel="stylesheet" href="/zaptools/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://muhammadyousafb396-byte.github.io/zaptools/"},{"@type":"ListItem","position":2,"name":"Inflation Calculator","item":"https://muhammadyousafb396-byte.github.io/zaptools/inflation-calculator/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is inflation calculated here?","acceptedAnswer":{"@type":"Answer","text":"The future cost equals today's amount multiplied by (1 + inflation rate) raised to the number of years. Purchasing power works in reverse: today's amount divided by the same factor."}},{"@type":"Question","name":"What inflation rate should I use?","acceptedAnswer":{"@type":"Answer","text":"Many central banks target about 2% a year. Long-run averages in many countries sit between 2% and 4%, but your own cost of living may rise faster or slower. Try a few rates to see the range."}},{"@type":"Question","name":"Why does cash lose value under the mattress?","acceptedAnswer":{"@type":"Answer","text":"Prices rise while the number of notes stays the same, so the same cash buys less each year. At 3% inflation, money loses roughly half its purchasing power in about 24 years."}},{"@type":"Question","name":"How can I protect savings from inflation?","acceptedAnswer":{"@type":"Answer","text":"Savings need to grow at least as fast as inflation just to stand still in real terms. Compare the rate on any account or investment with the inflation rate you enter here; the gap is your real return."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Inflation Calculator","url":"https://muhammadyousafb396-byte.github.io/zaptools/inflation-calculator/","description":"Future cost and purchasing-power loss at any inflation rate, with a year-by-year table. Free, no signup.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3045520642994409" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-inner">
+<a class="logo" href="/zaptools/"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="34" height="34">ZapTools</a>
+<nav class="nav-links" aria-label="Main navigation"><a href="/zaptools/">Home</a><a href="/zaptools/calculator/">Calculator</a><a href="/zaptools/image-to-text/">OCR</a><a href="/zaptools/image-converter/">Converter</a><a href="/zaptools/seo-checker/">SEO Checker</a><a href="/zaptools/about.html">About</a></nav>
+</div></header>
+<main>
+<section class="tool-hero"><div class="container"><h1>Inflation Calculator</h1><p>See what today's money will cost in the future — and how much purchasing power idle cash quietly loses every year.</p></div></section>
+<div class="container">
+<p class="breadcrumb"><a href="/zaptools/">Home</a> &rsaquo; Inflation Calculator</p>
+<section class="tool-box" aria-label="Inflation Calculator tool">
+<div class="form-row">
+<div class="field"><label for="icAmount">Amount today ($)</label><input type="number" id="icAmount" value="1000" min="0" step="any"></div>
+<div class="field"><label for="icRate">Annual inflation rate (%)</label><input type="number" id="icRate" value="3" min="0" max="100" step="any"></div>
+<div class="field"><label for="icYears">Number of years</label><input type="number" id="icYears" value="10" min="0" max="100" step="1"></div>
+<div class="field"><label for="icStart">Starting year</label><input type="number" id="icStart" value="2026" min="1900" max="2200" step="1"></div>
+</div>
+<div class="result-box" id="icResult" role="status"></div>
+<p class="status" id="icStatus"></p>
+<div style="overflow-x:auto"><table class="rates" id="icTable" aria-label="Year by year inflation table"></table></div>
+</section>
+<section class="prose"><h2>How inflation compounds</h2><p>Inflation works like compound interest in reverse. At <strong>3% a year</strong>, prices do not rise by 30% over ten years — they rise by about <strong>34.4%</strong>, because each year's increase applies to already-higher prices. The formula is simple: future cost = amount &times; (1 + rate)<sup>years</sup>. Purchasing power is the mirror image: divide by the same factor to see what a fixed pile of cash will actually buy.</p>
+<h3>Use it for real decisions</h3><p>Planning a house deposit, a college fund or retirement? Enter the amount you need in today's money and the years until you need it — the future-cost figure is the target your savings really have to hit. Then check whether your savings rate beats inflation with our <a href="/zaptools/compound-interest/">Compound Interest Calculator</a>, compare pay over time with the <a href="/zaptools/salary-converter/">Salary Converter</a>, or see how a fixed mortgage payment shrinks in real terms with the <a href="/zaptools/mortgage-calculator/">Mortgage Calculator</a>.</p></section>
+<section class="faq"><h2 style="text-align:center;margin-bottom:16px">Frequently Asked Questions</h2><div class="prose">
+<details><summary>How is inflation calculated here?</summary><p>The future cost equals today's amount multiplied by (1 + inflation rate) raised to the number of years. Purchasing power works in reverse: today's amount divided by the same factor.</p></details>
+<details><summary>What inflation rate should I use?</summary><p>Many central banks target about 2% a year. Long-run averages in many countries sit between 2% and 4%, but your own cost of living may rise faster or slower. Try a few rates to see the range.</p></details>
+<details><summary>Why does cash lose value under the mattress?</summary><p>Prices rise while the number of notes stays the same, so the same cash buys less each year. At 3% inflation, money loses roughly half its purchasing power in about 24 years.</p></details>
+<details><summary>How can I protect savings from inflation?</summary><p>Savings need to grow at least as fast as inflation just to stand still in real terms. Compare the rate on any account or investment with the inflation rate you enter here; the gap is your real return.</p></details>
+</div></section>
+</div></main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div><div class="footer-logo"><img src="/zaptools/assets/logo.png" alt="ZapTools logo" width="28" height="28">ZapTools</div><p style="font-size:.9rem">Free online tools that respect your privacy. Everything runs in your browser.</p></div>
+<div><h4>Popular Tools</h4><a href="/zaptools/">Currency Converter</a><a href="/zaptools/calculator/">Scientific Calculator</a><a href="/zaptools/age-calculator/">Age Calculator</a><a href="/zaptools/bmi-calculator/">BMI Calculator</a></div>
+<div><h4>More Tools</h4><a href="/zaptools/word-counter/">Word Counter</a><a href="/zaptools/password-generator/">Password Generator</a><a href="/zaptools/qr-generator/">QR Generator</a><a href="/zaptools/seo-checker/">SEO Checker</a></div>
+<div><h4>Company</h4><a href="/zaptools/about.html">About Us</a><a href="/zaptools/contact.html">Contact</a><a href="/zaptools/privacy.html">Privacy Policy</a></div>
+</div>
+<nav class="sister-sites" aria-label="More sites by the same author"><strong>More from our sites:</strong> <a href="https://muhammadyousafb396-byte.github.io/ai-tools-hub/">AI Tools Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/promptspark-hub/">PromptSpark Hub</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/zaptools/">ZapTools — 99 free online tools, no signup</a> &middot; <a href="https://muhammadyousafb396-byte.github.io/eco-living-hub/">Eco Living Hub</a></nav>
+<div class="footer-bottom">&copy; <span data-year></span> ZapTools. All rights reserved.</div>
+</div></footer>
+<script src="/zaptools/app.js"></script>
+<script>(function(){
+function money(v){return '$'+v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function num(id){return parseFloat(document.getElementById(id).value);}
+function run(){
+ var box=document.getElementById('icResult'),st=document.getElementById('icStatus'),tbl=document.getElementById('icTable');
+ var amount=num('icAmount'),rate=num('icRate'),years=num('icYears'),start=num('icStart');
+ if(!(amount>0)||isNaN(rate)||rate<0||rate>100||isNaN(years)||years<0||years>100||isNaN(start)){
+   box.textContent='Enter an amount above 0, an inflation rate between 0% and 100%, and 0 to 100 years.';
+   st.textContent='';tbl.innerHTML='';return;
+ }
+ years=Math.round(years);start=Math.round(start);
+ var factor=Math.pow(1+rate/100,years);
+ var future=amount*factor;
+ var power=amount/factor;
+ var totalInflation=(factor-1)*100;
+ var halfLife=rate>0?Math.log(2)/Math.log(1+rate/100):Infinity;
+ box.innerHTML='<strong>'+money(amount)+' today will cost '+money(future)+' in '+(start+years)+'</strong><br>'+
+  '<strong>Purchasing power left:</strong> '+money(power)+' in today\'s money &nbsp; <strong>Value lost:</strong> '+money(amount-power)+'<br>'+
+  '<strong>Total inflation over '+years+' year'+(years===1?'':'s')+':</strong> '+totalInflation.toFixed(1)+'%'+
+  (rate>0?' &nbsp; <strong>Cash halves in value every:</strong> '+halfLife.toFixed(1)+' years':'');
+ st.textContent=rate===0?'At 0% inflation prices never change — try 2% to 4% for a realistic long-run rate.':'Estimate only — real inflation varies year to year. Nothing you type leaves your browser.';
+ var rows='<tr><th>Year</th><th>Equivalent cost</th><th>Purchasing power of '+money(amount)+'</th></tr>';
+ for(var y=0;y<=years;y++){
+   var f=Math.pow(1+rate/100,y);
+   rows+='<tr><td>'+(start+y)+'</td><td>'+money(amount*f)+'</td><td>'+money(amount/f)+'</td></tr>';
+ }
+ tbl.innerHTML=rows;
+}
+['icAmount','icRate','icYears','icStart'].forEach(function(id){
+ document.getElementById(id).addEventListener('input',run);
+});
+run();
+})();</script>
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:14px 20px;z-index:9999;font-size:14px;box-shadow:0 -2px 10px rgba(0,0,0,.3);font-family:inherit;"><div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;"><span>We use cookies for analytics. <a href="/zaptools/privacy.html" style="color:#7aa2ff;">Learn more</a></span><button onclick="acceptCookies()" style="background:#4f7cff;color:#fff;border:none;padding:8px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:14px;">Accept</button></div></div>
+<script>(function(){try{if(!localStorage.getItem('cookie-consent'))document.getElementById('cookie-banner').style.display='block';window.acceptCookies=function(){try{localStorage.setItem('cookie-consent','accepted');}catch(e){}document.getElementById('cookie-banner').style.display='none';};}catch(e){}})();</script>
+</body></html>
